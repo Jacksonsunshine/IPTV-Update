@@ -1,377 +1,730 @@
-2026-12-24 20:58:33,350 - 加载黑名单: 195976 个链接
-2026-12-24 20:58:33,350 - ==================================================
-2026-12-24 20:58:33,350 - 直播源检测工具
-2026-12-24 20:58:33,350 - ==================================================
-2026-12-24 20:58:33,351 - 白名单: 169 个
-2026-12-24 20:58:33,351 - ℹ️ 使用默认 urls.txt
-2026-12-24 20:58:33,750 - 获取 https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/assets/test.txt → 1985 条
-2026-12-24 20:58:34,041 - 获取 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt → 1619 条
-2026-12-24 20:58:34,082 - 拉取失败 https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:34,404 - 获取 https://raw.githubusercontent.com/Supprise0901/TVBox_live/refs/heads/main/live.txt → 717 条
-2026-12-24 20:58:34,651 - 获取 https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u → 1 条
-2026-12-24 20:58:35,050 - 获取 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u → 1226 条
-2026-12-24 20:58:35,090 - 拉取失败 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:35,131 - 拉取失败 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/%E5%92%AA%E5%92%95%E7%9B%B4%E6%92%AD.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:35,173 - 拉取失败 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/%E5%B0%8F%E8%82%A5%E7%BE%8A.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:35,496 - 获取 https://raw.githubusercontent.com/skddyj/iptv/refs/heads/main/IPTV.m3u → 82 条
-2026-12-24 20:58:35,537 - 拉取失败 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:35,587 - 拉取失败 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv6.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:35,778 - 拉取失败 https://raw.githubusercontent.com/cyalias/mytvs-github/refs/heads/main/mytv.txt: HTTP Error 404: Not Found
-2026-12-24 20:58:35,983 - 获取 https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/ipv4.txt → 75 条
-2026-12-24 20:58:36,279 - 获取 https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 → 2196 条
-2026-12-24 20:58:36,417 - 获取 https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u → 123 条
-2026-12-24 20:58:36,644 - 拉取失败 https://raw.githubusercontent.com/onlylove2023/iptv/refs/heads/main/IPTV.m3u: HTTP Error 404: Not Found
-2026-12-24 20:58:36,685 - 拉取失败 https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:36,735 - 拉取失败 https://raw.githubusercontent.com/cyh92/iptv-api-weishi/refs/heads/master/output/weishi.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:36,872 - 获取 https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx.txt → 6 条
-2026-12-24 20:58:36,912 - 拉取失败 https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/others_output.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:36,953 - 拉取失败 https://raw.githubusercontent.com/hujingguang/ChinaIPTV/refs/heads/main/cnTV_AutoUpdate.m3u8: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:36,991 - 拉取失败 https://raw.githubusercontent.com/jiangnan1224/iptv_ipv4_live/refs/heads/main/live_ipv4.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:37,270 - 拉取失败 https://raw.githubusercontent.com/liuchuang0321/K-TV/refs/heads/master/output/user_result.m3u: HTTP Error 404: Not Found
-2026-12-24 20:58:37,421 - 获取 https://raw.githubusercontent.com/wwb521/live/refs/heads/main/tv.txt → 58 条
-2026-12-24 20:58:37,821 - 获取 https://raw.githubusercontent.com/zhi35/iptv/refs/heads/master/iptv.m3u → 315 条
-2026-12-24 20:58:37,969 - 获取 https://raw.githubusercontent.com/cyh92/iptv-api-cctv/refs/heads/master/output/cctv.m3u → 52 条
-2026-12-24 20:58:38,203 - 拉取失败 https://raw.githubusercontent.com/0610840119/iptv-api/refs/heads/master/output/xp_result.m3u: HTTP Error 404: Not Found
-2026-12-24 20:58:38,245 - 拉取失败 https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:38,287 - 拉取失败 https://raw.githubusercontent.com/MemoryCollection/IPTV/refs/heads/main/hotel.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:38,328 - 拉取失败 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:38,368 - 拉取失败 https://raw.githubusercontent.com/mlzlzj/hnyuan/refs/heads/main/iptv_list.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:38,719 - 获取 https://raw.githubusercontent.com/altn2025/iptv/main/iptv.m3u → 371 条
-2026-12-24 20:58:39,019 - 获取 https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt → 202 条
-2026-12-24 20:58:39,302 - 获取 https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.txt → 1 条
-2026-12-24 20:58:39,351 - 拉取失败 https://raw.githubusercontent.com/junge3333/juds6/main/yszb1.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:39,507 - 拉取失败 https://raw.githubusercontent.com/zzmaze/iptv/main/itvlist.txt: HTTP Error 404: Not Found
-2026-12-24 20:58:39,876 - 获取 https://raw.githubusercontent.com/maitel2020/iptv-self-use/main/iptv.txt → 72 条
-2026-12-24 20:58:39,926 - 拉取失败 https://raw.githubusercontent.com/n3rddd/CTVLive/refs/heads/main/live.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:39,966 - 拉取失败 https://raw.githubusercontent.com/xiongjian83/TvBox/refs/heads/main/live.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:40,372 - 获取 https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/live.txt → 1118 条
-2026-12-24 20:58:40,413 - 拉取失败 https://raw.githubusercontent.com/alienlu/iptv/refs/heads/master/iptv.txt: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:40,686 - 获取 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/台湾香港澳门2023.m3u → 151 条
-2026-12-24 20:58:41,043 - 获取 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内电视台2023.m3u8 → 286 条
-2026-12-24 20:58:41,084 - 拉取失败 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/轮播_华数.黑莓.NewTV.SiTV.CIBN.m3u: HTTP Error 503: Backend.max_conn reached
-2026-12-24 20:58:41,302 - 获取 https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt → 0 条
-2026-12-24 20:58:41,473 - 拉取失败 https://raw.githubusercontent.com/yuanzl77/IPTV/refs/heads/main/live.txt: HTTP Error 404: Not Found
-2026-12-24 20:58:42,018 - 获取 https://2121.ccwu.cc → 1 条
-2026-12-24 20:58:52,294 - 拉取失败 https://jsnzkpg.us.ci/live.m3u: <urlopen error [Errno -3] Temporary failure in name resolution>
-2026-12-24 20:58:53,053 - 拉取失败 https://sports.de5.net/xiaohongshu/xhsworldcup.m3u: HTTP Error 404: Not Found
-2026-12-24 20:58:58,079 - 拉取失败 http://rihou.cc:555/gggg.nzk: <urlopen error timed out>
-2026-12-24 20:58:58,514 - 获取 https://seep.eu.org/develop202.github.io/migu_video/interface.txt → 0 条
-2026-12-24 20:58:58,796 - 获取 https://yg.ygbox.de5.net/huya.php → 119 条
-2026-12-24 20:59:00,335 - 获取 https://ilook.epg.one/5CM5SY98BF24PL/2 → 4097 条
-2026-12-24 20:59:10,365 - 拉取失败 https://ha.msbot.dpdns.org/4gtv_api.php: <urlopen error [Errno -2] Name or service not known>
-2026-12-24 20:59:10,528 - 获取 https://iptv-org.github.io/iptv/index.m3u → 11463 条
-2026-12-24 20:59:10,674 - 获取 https://iptv.catvod.com/tv.m3u → 0 条
-2026-12-24 20:59:11,529 - 获取 https://xn--6orr3pi6g9uu.top/zb/zb.txt → 164387 条
-2026-12-24 20:59:11,640 - 拉取失败 https://live.freetv.top/douyuyqk.m3u: HTTP Error 403: Forbidden
-2026-12-24 20:59:11,990 - 获取 https://live.zhoujie218.top/tv/iptv4.txt → 426 条
-2026-12-24 20:59:17,044 - 拉取失败 https://t.freetv.fun/m3u/playlist.txt: The read operation timed out
-2026-12-24 20:59:22,075 - 拉取失败 https://t.freetv.fun/m3u/taiwan.txt: The read operation timed out
-2026-12-24 20:59:27,109 - 拉取失败 https://t.freetv.fun/m3u/hong_kong.txt: The read operation timed out
-2026-12-24 20:59:32,141 - 拉取失败 https://t.freetv.fun/m3u/macao.txt: The read operation timed out
-2026-12-24 20:59:37,175 - 拉取失败 https://t.freetv.fun/m3u/japan.txt: The read operation timed out
-2026-12-24 20:59:37,429 - 获取 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u → 170 条
-2026-12-24 20:59:37,665 - 获取 https://live.hacks.tools/tv/ipv4/categories/电影频道.m3u → 66 条
-2026-12-24 20:59:37,904 - 获取 https://live.hacks.tools/tv/ipv4/categories/儿童频道.m3u → 8 条
-2026-12-24 20:59:38,115 - 获取 https://live.hacks.tools/tv/ipv4/categories/纪录频道.m3u → 19 条
-2026-12-24 20:59:38,396 - 获取 https://live.hacks.tools/tv/ipv4/categories/其他频道.m3u → 8 条
-2026-12-24 20:59:38,611 - 获取 https://live.hacks.tools/tv/ipv4/categories/数字频道.m3u → 2 条
-2026-12-24 20:59:38,831 - 获取 https://live.hacks.tools/tv/ipv4/categories/体育频道.m3u → 1 条
-2026-12-24 20:59:39,065 - 获取 https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u → 21 条
-2026-12-24 20:59:39,292 - 获取 https://live.hacks.tools/tv/ipv4/categories/戏曲频道.m3u → 1 条
-2026-12-24 20:59:39,505 - 获取 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u → 13 条
-2026-12-24 20:59:39,734 - 获取 https://live.hacks.tools/tv/ipv4/categories/音乐频道.m3u → 1 条
-2026-12-24 20:59:39,945 - 获取 https://live.hacks.tools/tv/ipv4/categories/游戏频道.m3u → 1 条
-2026-12-24 20:59:40,167 - 获取 https://live.hacks.tools/tv/ipv4/categories/直播中国.m3u → 77 条
-2026-12-24 20:59:40,377 - 获取 https://live.hacks.tools/tv/ipv4/categories/综艺频道.m3u → 3 条
-2026-12-24 20:59:40,608 - 获取 https://live.hacks.tools/tv/ipv4/categories/解说频道.m3u → 2 条
-2026-12-24 20:59:40,825 - 获取 https://live.hacks.tools/tv/ipv6/categories/央视频道.m3u → 1 条
-2026-12-24 20:59:41,038 - 获取 https://live.hacks.tools/tv/ipv6/categories/地方频道.m3u → 4 条
-2026-12-24 20:59:41,255 - 获取 https://live.hacks.tools/tv/ipv6/categories/电影频道.m3u → 1 条
-2026-12-24 20:59:41,500 - 获取 https://live.hacks.tools/tv/ipv6/categories/儿童频道.m3u → 1 条
-2026-12-24 20:59:41,722 - 获取 https://live.hacks.tools/tv/ipv6/categories/其他频道.m3u → 1 条
-2026-12-24 20:59:41,946 - 获取 https://live.hacks.tools/tv/ipv6/categories/体育频道.m3u → 1 条
-2026-12-24 20:59:42,165 - 获取 https://live.hacks.tools/tv/ipv6/categories/卫视频道.m3u → 5 条
-2026-12-24 20:59:42,534 - 获取 https://live.iptv-free.com/iptv/categories/general.m3u → 2914 条
-2026-12-24 20:59:42,801 - 获取 https://live.iptv-free.com/iptv/categories/movies.m3u → 762 条
-2026-12-24 20:59:43,999 - 获取 https://tv.850930.xyz/kdsb.txt → 5336 条
-2026-12-24 20:59:44,227 - 获取 https://tv.850930.xyz/pix.m3u → 59 条
-2026-12-24 20:59:45,241 - 获取 https://live.zbds.org/tv/iptv4.txt → 0 条
-2026-12-24 20:59:45,531 - 获取 https://iptv.zsdc.eu.org/home/iptv.m3u8 → 160 条
-2026-12-24 20:59:50,578 - 拉取失败 https://freetv.fun/test_channels_original_new.txt: The read operation timed out
-2026-12-24 20:59:51,504 - 获取 https://jihulab.com/-/snippets/5265/raw/main/.txt → 1 条
-2026-12-24 20:59:52,997 - 拉取失败 https://cc-im-kefu-cos.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/d4fe44c5-107c-4511-af02-aa08fb10dff7/2024-04-25/2024-04-25_17:22:21/1714036941087/98644330/wexiptv.txt: HTTP Error 403: Forbidden
-2026-12-24 20:59:53,155 - 获取 https://m3u.ibert.me/txt/fmml_ipv6.txt → 82 条
-2026-12-24 20:59:53,280 - 获取 https://m3u.ibert.me/txt/ycl_iptv.txt → 96 条
-2026-12-24 20:59:53,405 - 获取 https://m3u.ibert.me/txt/y_g.txt → 123 条
-2026-12-24 20:59:53,657 - 获取 https://gitlab.com/p2v5/wangtv/-/raw/main/lunbo.txt → 483 条
-2026-12-24 20:59:55,789 - 获取 https://gitee.com/tushaoyong/live/raw/master/%E6%8E%A5%E5%8F%A3/IPV6.txt → 254 条
-2026-12-24 21:00:00,824 - 拉取失败 http://tot.totalh.net/tttt.txt: <urlopen error timed out>
-2026-12-24 21:00:01,097 - 黑名单跳过: 188866 | 待检测: 13134
-2026-12-24 21:00:01,097 - 开始检测 13134 个
-2026-12-24 21:00:02,280 - 进度 50/13134 | 有效 43 | 失败 7
-2026-12-24 21:00:03,187 - 进度 100/13134 | 有效 92 | 失败 8
-2026-12-24 21:00:04,332 - 进度 150/13134 | 有效 142 | 失败 8
-2026-12-24 21:00:04,820 - 进度 200/13134 | 有效 192 | 失败 8
-2026-12-24 21:00:05,705 - 进度 250/13134 | 有效 242 | 失败 8
-2026-12-24 21:00:06,446 - 进度 300/13134 | 有效 292 | 失败 8
-2026-12-24 21:00:07,208 - 进度 350/13134 | 有效 342 | 失败 8
-2026-12-24 21:00:07,750 - 进度 400/13134 | 有效 392 | 失败 8
-2026-12-24 21:00:08,423 - 进度 450/13134 | 有效 442 | 失败 8
-2026-12-24 21:00:09,444 - 进度 500/13134 | 有效 491 | 失败 9
-2026-12-24 21:00:10,992 - 进度 550/13134 | 有效 541 | 失败 9
-2026-12-24 21:00:12,002 - 进度 600/13134 | 有效 589 | 失败 11
-2026-12-24 21:00:13,369 - 进度 650/13134 | 有效 635 | 失败 15
-2026-12-24 21:00:14,157 - 进度 700/13134 | 有效 672 | 失败 26
-2026-12-24 21:00:14,947 - 进度 750/13134 | 有效 720 | 失败 28
-2026-12-24 21:00:15,864 - 进度 800/13134 | 有效 767 | 失败 30
-2026-12-24 21:00:17,023 - 进度 850/13134 | 有效 816 | 失败 30
-2026-12-24 21:00:18,298 - 进度 900/13134 | 有效 864 | 失败 32
-2026-12-24 21:00:19,473 - 进度 950/13134 | 有效 907 | 失败 39
-2026-12-24 21:00:20,267 - 进度 1000/13134 | 有效 947 | 失败 49
-2026-12-24 21:00:20,404 - 进度 1050/13134 | 有效 953 | 失败 93
-2026-12-24 21:00:20,491 - 进度 1100/13134 | 有效 957 | 失败 139
-2026-12-24 21:00:20,909 - 进度 1150/13134 | 有效 973 | 失败 173
-2026-12-24 21:00:21,372 - 进度 1200/13134 | 有效 1017 | 失败 179
-2026-12-24 21:00:22,034 - 进度 1250/13134 | 有效 1065 | 失败 181
-2026-12-24 21:00:23,116 - 进度 1300/13134 | 有效 1114 | 失败 182
-2026-12-24 21:00:24,203 - 进度 1350/13134 | 有效 1162 | 失败 184
-2026-12-24 21:00:25,648 - 进度 1400/13134 | 有效 1211 | 失败 185
-2026-12-24 21:00:26,936 - 进度 1450/13134 | 有效 1261 | 失败 185
-2026-12-24 21:00:28,550 - 进度 1500/13134 | 有效 1309 | 失败 187
-2026-12-24 21:00:29,982 - 进度 1550/13134 | 有效 1354 | 失败 192
-2026-12-24 21:00:30,858 - 进度 1600/13134 | 有效 1404 | 失败 192
-2026-12-24 21:00:32,172 - 进度 1650/13134 | 有效 1454 | 失败 192
-2026-12-24 21:00:33,385 - 进度 1700/13134 | 有效 1503 | 失败 193
-2026-12-24 21:00:34,203 - 进度 1750/13134 | 有效 1553 | 失败 193
-2026-12-24 21:00:35,357 - 进度 1800/13134 | 有效 1603 | 失败 193
-2026-12-24 21:00:36,257 - 进度 1850/13134 | 有效 1651 | 失败 195
-2026-12-24 21:00:37,073 - 进度 1900/13134 | 有效 1700 | 失败 196
-2026-12-24 21:00:38,143 - 进度 1950/13134 | 有效 1749 | 失败 197
-2026-12-24 21:00:39,256 - 进度 2000/13134 | 有效 1798 | 失败 198
-2026-12-24 21:00:40,451 - 进度 2050/13134 | 有效 1848 | 失败 198
-2026-12-24 21:00:41,132 - 进度 2100/13134 | 有效 1898 | 失败 198
-2026-12-24 21:00:42,024 - 进度 2150/13134 | 有效 1948 | 失败 198
-2026-12-24 21:00:42,675 - 进度 2200/13134 | 有效 1991 | 失败 205
-2026-12-24 21:00:43,000 - 进度 2250/13134 | 有效 2041 | 失败 205
-2026-12-24 21:00:43,504 - 进度 2300/13134 | 有效 2091 | 失败 205
-2026-12-24 21:00:51,194 - 进度 2350/13134 | 有效 2135 | 失败 206
-2026-12-24 21:00:58,870 - 进度 2400/13134 | 有效 2135 | 失败 206
-2026-12-24 21:01:07,419 - 进度 2450/13134 | 有效 2150 | 失败 206
-2026-12-24 21:01:09,726 - 进度 2500/13134 | 有效 2200 | 失败 206
-2026-12-24 21:01:11,967 - 进度 2550/13134 | 有效 2250 | 失败 206
-2026-12-24 21:01:13,727 - 进度 2600/13134 | 有效 2293 | 失败 206
-2026-12-24 21:01:14,720 - 进度 2650/13134 | 有效 2333 | 失败 206
-2026-12-24 21:01:15,536 - 进度 2700/13134 | 有效 2383 | 失败 206
-2026-12-24 21:01:16,567 - 进度 2750/13134 | 有效 2433 | 失败 206
-2026-12-24 21:01:17,422 - 进度 2800/13134 | 有效 2483 | 失败 206
-2026-12-24 21:01:18,469 - 进度 2850/13134 | 有效 2533 | 失败 206
-2026-12-24 21:01:19,840 - 进度 2900/13134 | 有效 2583 | 失败 206
-2026-12-24 21:01:20,914 - 进度 2950/13134 | 有效 2633 | 失败 206
-2026-12-24 21:01:21,794 - 进度 3000/13134 | 有效 2683 | 失败 206
-2026-12-24 21:01:22,836 - 进度 3050/13134 | 有效 2733 | 失败 206
-2026-12-24 21:01:23,840 - 进度 3100/13134 | 有效 2783 | 失败 206
-2026-12-24 21:01:25,900 - 进度 3150/13134 | 有效 2832 | 失败 207
-2026-12-24 21:01:30,928 - 进度 3200/13134 | 有效 2881 | 失败 208
-2026-12-24 21:01:34,568 - 进度 3250/13134 | 有效 2930 | 失败 209
-2026-12-24 21:01:36,155 - 进度 3300/13134 | 有效 2979 | 失败 210
-2026-12-24 21:01:37,153 - 进度 3350/13134 | 有效 3022 | 失败 217
-2026-12-24 21:01:38,278 - 进度 3400/13134 | 有效 3068 | 失败 221
-2026-12-24 21:01:38,912 - 进度 3450/13134 | 有效 3116 | 失败 223
-2026-12-24 21:01:39,685 - 进度 3500/13134 | 有效 3164 | 失败 225
-2026-12-24 21:01:40,581 - 进度 3550/13134 | 有效 3214 | 失败 225
-2026-12-24 21:01:41,591 - 进度 3600/13134 | 有效 3263 | 失败 226
-2026-12-24 21:01:42,212 - 进度 3650/13134 | 有效 3309 | 失败 230
-2026-12-24 21:01:43,173 - 进度 3700/13134 | 有效 3350 | 失败 239
-2026-12-24 21:01:44,585 - 进度 3750/13134 | 有效 3396 | 失败 243
-2026-12-24 21:01:45,556 - 进度 3800/13134 | 有效 3444 | 失败 245
-2026-12-24 21:01:46,215 - 进度 3850/13134 | 有效 3480 | 失败 259
-2026-12-24 21:01:47,018 - 进度 3900/13134 | 有效 3524 | 失败 265
-2026-12-24 21:01:47,776 - 进度 3950/13134 | 有效 3569 | 失败 270
-2026-12-24 21:01:48,362 - 进度 4000/13134 | 有效 3616 | 失败 273
-2026-12-24 21:01:49,057 - 进度 4050/13134 | 有效 3653 | 失败 286
-2026-12-24 21:01:49,763 - 进度 4100/13134 | 有效 3699 | 失败 290
-2026-12-24 21:01:50,598 - 进度 4150/13134 | 有效 3740 | 失败 299
-2026-12-24 21:01:51,500 - 进度 4200/13134 | 有效 3789 | 失败 300
-2026-12-24 21:01:52,271 - 进度 4250/13134 | 有效 3837 | 失败 302
-2026-12-24 21:01:53,045 - 进度 4300/13134 | 有效 3880 | 失败 309
-2026-12-24 21:01:53,910 - 进度 4350/13134 | 有效 3926 | 失败 313
-2026-12-24 21:01:54,442 - 进度 4400/13134 | 有效 3974 | 失败 315
-2026-12-24 21:01:54,979 - 进度 4450/13134 | 有效 4018 | 失败 321
-2026-12-24 21:01:55,952 - 进度 4500/13134 | 有效 4065 | 失败 324
-2026-12-24 21:01:56,579 - 进度 4550/13134 | 有效 4113 | 失败 326
-2026-12-24 21:01:57,274 - 进度 4600/13134 | 有效 4157 | 失败 332
-2026-12-24 21:01:58,119 - 进度 4650/13134 | 有效 4206 | 失败 333
-2026-12-24 21:01:58,914 - 进度 4700/13134 | 有效 4249 | 失败 340
-2026-12-24 21:01:59,835 - 进度 4750/13134 | 有效 4284 | 失败 355
-2026-12-24 21:02:00,808 - 进度 4800/13134 | 有效 4328 | 失败 361
-2026-12-24 21:02:01,678 - 进度 4850/13134 | 有效 4373 | 失败 366
-2026-12-24 21:02:02,935 - 进度 4900/13134 | 有效 4418 | 失败 371
-2026-12-24 21:02:03,789 - 进度 4950/13134 | 有效 4457 | 失败 382
-2026-12-24 21:02:04,569 - 进度 5000/13134 | 有效 4500 | 失败 389
-2026-12-24 21:02:05,421 - 进度 5050/13134 | 有效 4546 | 失败 393
-2026-12-24 21:02:06,223 - 进度 5100/13134 | 有效 4585 | 失败 404
-2026-12-24 21:02:07,236 - 进度 5150/13134 | 有效 4629 | 失败 410
-2026-12-24 21:02:08,087 - 进度 5200/13134 | 有效 4671 | 失败 418
-2026-12-24 21:02:08,576 - 进度 5250/13134 | 有效 4697 | 失败 442
-2026-12-24 21:02:09,387 - 进度 5300/13134 | 有效 4746 | 失败 443
-2026-12-24 21:02:10,635 - 进度 5350/13134 | 有效 4795 | 失败 444
-2026-12-24 21:02:11,741 - 进度 5400/13134 | 有效 4840 | 失败 449
-2026-12-24 21:02:12,550 - 进度 5450/13134 | 有效 4884 | 失败 455
-2026-12-24 21:02:13,684 - 进度 5500/13134 | 有效 4931 | 失败 458
-2026-12-24 21:02:14,650 - 进度 5550/13134 | 有效 4974 | 失败 465
-2026-12-24 21:02:15,539 - 进度 5600/13134 | 有效 5018 | 失败 471
-2026-12-24 21:02:16,481 - 进度 5650/13134 | 有效 5058 | 失败 481
-2026-12-24 21:02:17,465 - 进度 5700/13134 | 有效 5103 | 失败 486
-2026-12-24 21:02:18,466 - 进度 5750/13134 | 有效 5143 | 失败 496
-2026-12-24 21:02:19,249 - 进度 5800/13134 | 有效 5187 | 失败 502
-2026-12-24 21:02:20,180 - 进度 5850/13134 | 有效 5229 | 失败 510
-2026-12-24 21:02:21,430 - 进度 5900/13134 | 有效 5277 | 失败 512
-2026-12-24 21:02:22,279 - 进度 5950/13134 | 有效 5318 | 失败 521
-2026-12-24 21:02:23,323 - 进度 6000/13134 | 有效 5358 | 失败 531
-2026-12-24 21:02:24,255 - 进度 6050/13134 | 有效 5407 | 失败 532
-2026-12-24 21:02:25,172 - 进度 6100/13134 | 有效 5450 | 失败 539
-2026-12-24 21:02:25,898 - 进度 6150/13134 | 有效 5492 | 失败 547
-2026-12-24 21:02:27,018 - 进度 6200/13134 | 有效 5531 | 失败 558
-2026-12-24 21:02:27,766 - 进度 6250/13134 | 有效 5573 | 失败 566
-2026-12-24 21:02:28,279 - 进度 6300/13134 | 有效 5619 | 失败 570
-2026-12-24 21:02:29,022 - 进度 6350/13134 | 有效 5659 | 失败 580
-2026-12-24 21:02:29,972 - 进度 6400/13134 | 有效 5701 | 失败 588
-2026-12-24 21:02:30,759 - 进度 6450/13134 | 有效 5742 | 失败 597
-2026-12-24 21:02:31,608 - 进度 6500/13134 | 有效 5783 | 失败 606
-2026-12-24 21:02:32,488 - 进度 6550/13134 | 有效 5822 | 失败 617
-2026-12-24 21:02:33,233 - 进度 6600/13134 | 有效 5871 | 失败 618
-2026-12-24 21:02:34,176 - 进度 6650/13134 | 有效 5911 | 失败 628
-2026-12-24 21:02:35,162 - 进度 6700/13134 | 有效 5956 | 失败 633
-2026-12-24 21:02:35,893 - 进度 6750/13134 | 有效 6000 | 失败 639
-2026-12-24 21:02:36,711 - 进度 6800/13134 | 有效 6045 | 失败 644
-2026-12-24 21:02:37,835 - 进度 6850/13134 | 有效 6087 | 失败 652
-2026-12-24 21:02:38,802 - 进度 6900/13134 | 有效 6137 | 失败 652
-2026-12-24 21:02:39,962 - 进度 6950/13134 | 有效 6182 | 失败 657
-2026-12-24 21:02:40,832 - 进度 7000/13134 | 有效 6226 | 失败 663
-2026-12-24 21:02:41,735 - 进度 7050/13134 | 有效 6271 | 失败 668
-2026-12-24 21:02:42,554 - 进度 7100/13134 | 有效 6318 | 失败 671
-2026-12-24 21:02:43,481 - 进度 7150/13134 | 有效 6361 | 失败 678
-2026-12-24 21:02:44,225 - 进度 7200/13134 | 有效 6404 | 失败 685
-2026-12-24 21:02:45,211 - 进度 7250/13134 | 有效 6450 | 失败 689
-2026-12-24 21:02:46,099 - 进度 7300/13134 | 有效 6498 | 失败 691
-2026-12-24 21:02:46,905 - 进度 7350/13134 | 有效 6540 | 失败 699
-2026-12-24 21:02:47,789 - 进度 7400/13134 | 有效 6588 | 失败 701
-2026-12-24 21:02:48,577 - 进度 7450/13134 | 有效 6635 | 失败 704
-2026-12-24 21:02:49,509 - 进度 7500/13134 | 有效 6683 | 失败 706
-2026-12-24 21:02:50,705 - 进度 7550/13134 | 有效 6726 | 失败 713
-2026-12-24 21:02:51,584 - 进度 7600/13134 | 有效 6773 | 失败 716
-2026-12-24 21:02:52,521 - 进度 7650/13134 | 有效 6820 | 失败 719
-2026-12-24 21:02:53,573 - 进度 7700/13134 | 有效 6867 | 失败 722
-2026-12-24 21:02:54,527 - 进度 7750/13134 | 有效 6916 | 失败 723
-2026-12-24 21:02:55,307 - 进度 7800/13134 | 有效 6957 | 失败 732
-2026-12-24 21:02:56,025 - 进度 7850/13134 | 有效 7000 | 失败 739
-2026-12-24 21:02:56,810 - 进度 7900/13134 | 有效 7045 | 失败 744
-2026-12-24 21:02:57,556 - 进度 7950/13134 | 有效 7075 | 失败 764
-2026-12-24 21:02:58,374 - 进度 8000/13134 | 有效 7118 | 失败 771
-2026-12-24 21:02:59,075 - 进度 8050/13134 | 有效 7162 | 失败 777
-2026-12-24 21:02:59,973 - 进度 8100/13134 | 有效 7207 | 失败 782
-2026-12-24 21:03:01,001 - 进度 8150/13134 | 有效 7254 | 失败 785
-2026-12-24 21:03:01,697 - 进度 8200/13134 | 有效 7293 | 失败 796
-2026-12-24 21:03:02,523 - 进度 8250/13134 | 有效 7339 | 失败 800
-2026-12-24 21:03:03,229 - 进度 8300/13134 | 有效 7383 | 失败 806
-2026-12-24 21:03:03,924 - 进度 8350/13134 | 有效 7431 | 失败 808
-2026-12-24 21:03:04,759 - 进度 8400/13134 | 有效 7475 | 失败 814
-2026-12-24 21:03:05,241 - 进度 8450/13134 | 有效 7503 | 失败 836
-2026-12-24 21:03:05,951 - 进度 8500/13134 | 有效 7541 | 失败 848
-2026-12-24 21:03:06,647 - 进度 8550/13134 | 有效 7585 | 失败 854
-2026-12-24 21:03:07,418 - 进度 8600/13134 | 有效 7627 | 失败 862
-2026-12-24 21:03:08,474 - 进度 8650/13134 | 有效 7673 | 失败 866
-2026-12-24 21:03:09,538 - 进度 8700/13134 | 有效 7718 | 失败 871
-2026-12-24 21:03:10,411 - 进度 8750/13134 | 有效 7766 | 失败 873
-2026-12-24 21:03:10,967 - 进度 8800/13134 | 有效 7806 | 失败 883
-2026-12-24 21:03:11,999 - 进度 8850/13134 | 有效 7852 | 失败 887
-2026-12-24 21:03:12,626 - 进度 8900/13134 | 有效 7900 | 失败 889
-2026-12-24 21:03:13,295 - 进度 8950/13134 | 有效 7943 | 失败 896
-2026-12-24 21:03:14,068 - 进度 9000/13134 | 有效 7986 | 失败 903
-2026-12-24 21:03:14,907 - 进度 9050/13134 | 有效 8023 | 失败 916
-2026-12-24 21:03:15,736 - 进度 9100/13134 | 有效 8065 | 失败 924
-2026-12-24 21:03:16,686 - 进度 9150/13134 | 有效 8114 | 失败 925
-2026-12-24 21:03:17,444 - 进度 9200/13134 | 有效 8164 | 失败 925
-2026-12-24 21:03:18,402 - 进度 9250/13134 | 有效 8212 | 失败 927
-2026-12-24 21:03:19,290 - 进度 9300/13134 | 有效 8258 | 失败 931
-2026-12-24 21:03:20,017 - 进度 9350/13134 | 有效 8308 | 失败 931
-2026-12-24 21:03:21,004 - 进度 9400/13134 | 有效 8358 | 失败 931
-2026-12-24 21:03:21,757 - 进度 9450/13134 | 有效 8408 | 失败 931
-2026-12-24 21:03:22,215 - 进度 9500/13134 | 有效 8458 | 失败 931
-2026-12-24 21:03:23,093 - 进度 9550/13134 | 有效 8508 | 失败 931
-2026-12-24 21:03:23,910 - 进度 9600/13134 | 有效 8558 | 失败 931
-2026-12-24 21:03:24,542 - 进度 9650/13134 | 有效 8608 | 失败 931
-2026-12-24 21:03:24,857 - 进度 9700/13134 | 有效 8658 | 失败 931
-2026-12-24 21:03:25,188 - 进度 9750/13134 | 有效 8708 | 失败 931
-2026-12-24 21:03:25,570 - 进度 9800/13134 | 有效 8758 | 失败 931
-2026-12-24 21:03:25,899 - 进度 9850/13134 | 有效 8808 | 失败 931
-2026-12-24 21:03:26,203 - 进度 9900/13134 | 有效 8858 | 失败 931
-2026-12-24 21:03:26,484 - 进度 9950/13134 | 有效 8908 | 失败 931
-2026-12-24 21:03:27,592 - 进度 10000/13134 | 有效 8958 | 失败 931
-2026-12-24 21:03:28,365 - 进度 10050/13134 | 有效 9008 | 失败 931
-2026-12-24 21:03:29,425 - 进度 10100/13134 | 有效 9058 | 失败 931
-2026-12-24 21:03:30,867 - 进度 10150/13134 | 有效 9108 | 失败 931
-2026-12-24 21:03:31,225 - 进度 10200/13134 | 有效 9157 | 失败 932
-2026-12-24 21:03:31,579 - 进度 10250/13134 | 有效 9206 | 失败 933
-2026-12-24 21:03:32,322 - 进度 10300/13134 | 有效 9256 | 失败 933
-2026-12-24 21:03:33,384 - 进度 10350/13134 | 有效 9305 | 失败 934
-2026-12-24 21:03:34,394 - 进度 10400/13134 | 有效 9355 | 失败 934
-2026-12-24 21:03:35,193 - 进度 10450/13134 | 有效 9405 | 失败 934
-2026-12-24 21:03:35,684 - 进度 10500/13134 | 有效 9455 | 失败 934
-2026-12-24 21:03:37,427 - 进度 10550/13134 | 有效 9505 | 失败 934
-2026-12-24 21:03:38,424 - 进度 10600/13134 | 有效 9555 | 失败 934
-2026-12-24 21:03:39,640 - 进度 10650/13134 | 有效 9605 | 失败 934
-2026-12-24 21:03:40,544 - 进度 10700/13134 | 有效 9655 | 失败 934
-2026-12-24 21:03:41,315 - 进度 10750/13134 | 有效 9704 | 失败 935
-2026-12-24 21:03:42,219 - 进度 10800/13134 | 有效 9749 | 失败 940
-2026-12-24 21:03:43,075 - 进度 10850/13134 | 有效 9793 | 失败 946
-2026-12-24 21:03:44,029 - 进度 10900/13134 | 有效 9841 | 失败 948
-2026-12-24 21:03:44,848 - 进度 10950/13134 | 有效 9883 | 失败 956
-2026-12-24 21:03:45,601 - 进度 11000/13134 | 有效 9930 | 失败 959
-2026-12-24 21:03:46,267 - 进度 11050/13134 | 有效 9976 | 失败 963
-2026-12-24 21:03:46,966 - 进度 11100/13134 | 有效 10024 | 失败 965
-2026-12-24 21:03:47,773 - 进度 11150/13134 | 有效 10063 | 失败 976
-2026-12-24 21:03:48,629 - 进度 11200/13134 | 有效 10109 | 失败 980
-2026-12-24 21:03:49,552 - 进度 11250/13134 | 有效 10157 | 失败 982
-2026-12-24 21:03:50,351 - 进度 11300/13134 | 有效 10205 | 失败 984
-2026-12-24 21:03:51,407 - 进度 11350/13134 | 有效 10251 | 失败 988
-2026-12-24 21:03:52,634 - 进度 11400/13134 | 有效 10297 | 失败 992
-2026-12-24 21:03:53,620 - 进度 11450/13134 | 有效 10344 | 失败 995
-2026-12-24 21:03:54,298 - 进度 11500/13134 | 有效 10382 | 失败 1007
-2026-12-24 21:03:55,380 - 进度 11550/13134 | 有效 10427 | 失败 1012
-2026-12-24 21:03:56,360 - 进度 11600/13134 | 有效 10473 | 失败 1016
-2026-12-24 21:03:57,296 - 进度 11650/13134 | 有效 10521 | 失败 1018
-2026-12-24 21:03:58,047 - 进度 11700/13134 | 有效 10564 | 失败 1025
-2026-12-24 21:03:59,082 - 进度 11750/13134 | 有效 10612 | 失败 1027
-2026-12-24 21:03:59,864 - 进度 11800/13134 | 有效 10659 | 失败 1030
-2026-12-24 21:04:00,502 - 进度 11850/13134 | 有效 10701 | 失败 1038
-2026-12-24 21:04:01,230 - 进度 11900/13134 | 有效 10746 | 失败 1043
-2026-12-24 21:04:01,952 - 进度 11950/13134 | 有效 10786 | 失败 1053
-2026-12-24 21:04:02,782 - 进度 12000/13134 | 有效 10830 | 失败 1059
-2026-12-24 21:04:03,483 - 进度 12050/13134 | 有效 10875 | 失败 1064
-2026-12-24 21:04:04,500 - 进度 12100/13134 | 有效 10924 | 失败 1065
-2026-12-24 21:04:05,811 - 进度 12150/13134 | 有效 10969 | 失败 1070
-2026-12-24 21:04:06,858 - 进度 12200/13134 | 有效 11014 | 失败 1075
-2026-12-24 21:04:07,821 - 进度 12250/13134 | 有效 11050 | 失败 1089
-2026-12-24 21:04:08,550 - 进度 12300/13134 | 有效 11091 | 失败 1098
-2026-12-24 21:04:09,112 - 进度 12350/13134 | 有效 11119 | 失败 1120
-2026-12-24 21:04:10,201 - 进度 12400/13134 | 有效 11160 | 失败 1129
-2026-12-24 21:04:10,964 - 进度 12450/13134 | 有效 11200 | 失败 1139
-2026-12-24 21:04:11,709 - 进度 12500/13134 | 有效 11241 | 失败 1148
-2026-12-24 21:04:12,395 - 进度 12550/13134 | 有效 11277 | 失败 1162
-2026-12-24 21:04:12,822 - 进度 12600/13134 | 有效 11325 | 失败 1164
-2026-12-24 21:04:13,558 - 进度 12650/13134 | 有效 11374 | 失败 1165
-2026-12-24 21:04:14,413 - 进度 12700/13134 | 有效 11423 | 失败 1166
-2026-12-24 21:04:15,160 - 进度 12750/13134 | 有效 11473 | 失败 1166
-2026-12-24 21:04:16,155 - 进度 12800/13134 | 有效 11523 | 失败 1166
-2026-12-24 21:04:18,929 - 进度 12850/13134 | 有效 11570 | 失败 1169
-2026-12-24 21:04:25,134 - 进度 12900/13134 | 有效 11578 | 失败 1193
-2026-12-24 21:04:27,126 - 进度 12950/13134 | 有效 11616 | 失败 1193
-2026-12-24 21:04:40,748 - 进度 13000/13134 | 有效 11616 | 失败 1193
-2026-12-24 21:04:54,383 - 进度 13050/13134 | 有效 11616 | 失败 1193
-2026-12-24 21:05:04,673 - 进度 13100/13134 | 有效 11616 | 失败 1193
-2026-12-24 21:05:16,694 - 完成 | 有效 11617 | 新增失败 1193
-2026-12-24 21:05:17,011 - 黑名单已更新: 新增 965 个
-2026-12-24 21:05:17,121 - 保存成功：白名单11941条，黑名单190059条
-2026-12-24 21:05:17,123 - 总耗时：404.0s
-2026-12-24 21:05:17,123 - ==================================================
+2026-12-31 21:40:24,396 - 加载黑名单: 184438 个链接
+2026-12-31 21:40:24,396 - ==================================================
+2026-12-31 21:40:24,396 - 直播源检测工具
+2026-12-31 21:40:24,396 - ==================================================
+2026-12-31 21:40:24,396 - 白名单: 169 个
+2026-12-31 21:40:24,396 - ℹ️ 使用默认 urls.txt
+2026-12-31 21:40:24,586 - 获取 https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/assets/test.txt → 1985 条
+2026-12-31 21:40:24,736 - 获取 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt → 1619 条
+2026-12-31 21:40:24,867 - 拉取失败 https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1.m3u: HTTP Error 404: Not Found
+2026-12-31 21:40:25,027 - 获取 https://raw.githubusercontent.com/Supprise0901/TVBox_live/refs/heads/main/live.txt → 721 条
+2026-12-31 21:40:25,157 - 获取 https://raw.githubusercontent.com/zwc456baby/iptv_alive/refs/heads/master/live.m3u → 1 条
+2026-12-31 21:40:25,302 - 获取 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u → 1226 条
+2026-12-31 21:40:25,482 - 获取 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u → 862 条
+2026-12-31 21:40:25,602 - 拉取失败 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/%E5%92%AA%E5%92%95%E7%9B%B4%E6%92%AD.txt: HTTP Error 404: Not Found
+2026-12-31 21:40:25,715 - 拉取失败 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/%E5%B0%8F%E8%82%A5%E7%BE%8A.m3u: HTTP Error 404: Not Found
+2026-12-31 21:40:25,877 - 获取 https://raw.githubusercontent.com/skddyj/iptv/refs/heads/main/IPTV.m3u → 82 条
+2026-12-31 21:40:26,003 - 获取 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt → 350 条
+2026-12-31 21:40:26,111 - 获取 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv6.txt → 2 条
+2026-12-31 21:40:26,222 - 拉取失败 https://raw.githubusercontent.com/cyalias/mytvs-github/refs/heads/main/mytv.txt: HTTP Error 404: Not Found
+2026-12-31 21:40:26,360 - 获取 https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/ipv4.txt → 223 条
+2026-12-31 21:40:26,515 - 获取 https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 → 2196 条
+2026-12-31 21:40:26,664 - 获取 https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u → 123 条
+2026-12-31 21:40:26,771 - 拉取失败 https://raw.githubusercontent.com/onlylove2023/iptv/refs/heads/main/IPTV.m3u: HTTP Error 404: Not Found
+2026-12-31 21:40:26,901 - 获取 https://raw.githubusercontent.com/fanmingming/live/refs/heads/main/tv/m3u/ipv6.m3u → 82 条
+2026-12-31 21:40:27,050 - 获取 https://raw.githubusercontent.com/cyh92/iptv-api-weishi/refs/heads/master/output/weishi.m3u → 73 条
+2026-12-31 21:40:27,196 - 获取 https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/bbxx.txt → 6 条
+2026-12-31 21:40:27,403 - 获取 https://raw.githubusercontent.com/kimwang1978/collect-txt/refs/heads/main/others_output.txt → 11838 条
+2026-12-31 21:40:27,508 - 获取 https://raw.githubusercontent.com/hujingguang/ChinaIPTV/refs/heads/main/cnTV_AutoUpdate.m3u8 → 61 条
+2026-12-31 21:40:27,666 - 获取 https://raw.githubusercontent.com/jiangnan1224/iptv_ipv4_live/refs/heads/main/live_ipv4.txt → 0 条
+2026-12-31 21:40:27,808 - 拉取失败 https://raw.githubusercontent.com/liuchuang0321/K-TV/refs/heads/master/output/user_result.m3u: HTTP Error 404: Not Found
+2026-12-31 21:40:27,931 - 获取 https://raw.githubusercontent.com/wwb521/live/refs/heads/main/tv.txt → 58 条
+2026-12-31 21:40:28,056 - 获取 https://raw.githubusercontent.com/zhi35/iptv/refs/heads/master/iptv.m3u → 308 条
+2026-12-31 21:40:28,211 - 获取 https://raw.githubusercontent.com/cyh92/iptv-api-cctv/refs/heads/master/output/cctv.m3u → 54 条
+2026-12-31 21:40:28,337 - 拉取失败 https://raw.githubusercontent.com/0610840119/iptv-api/refs/heads/master/output/xp_result.m3u: HTTP Error 404: Not Found
+2026-12-31 21:40:28,441 - 获取 https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u → 58 条
+2026-12-31 21:40:28,581 - 获取 https://raw.githubusercontent.com/MemoryCollection/IPTV/refs/heads/main/hotel.txt → 50 条
+2026-12-31 21:40:28,633 - 获取 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u → 122 条
+2026-12-31 21:40:28,820 - 获取 https://raw.githubusercontent.com/mlzlzj/hnyuan/refs/heads/main/iptv_list.txt → 5698 条
+2026-12-31 21:40:28,994 - 获取 https://raw.githubusercontent.com/altn2025/iptv/main/iptv.m3u → 371 条
+2026-12-31 21:40:29,108 - 获取 https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt → 202 条
+2026-12-31 21:40:29,233 - 获取 https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.txt → 1 条
+2026-12-31 21:40:29,405 - 获取 https://raw.githubusercontent.com/junge3333/juds6/main/yszb1.txt → 1468 条
+2026-12-31 21:40:29,507 - 拉取失败 https://raw.githubusercontent.com/zzmaze/iptv/main/itvlist.txt: HTTP Error 404: Not Found
+2026-12-31 21:40:29,671 - 获取 https://raw.githubusercontent.com/maitel2020/iptv-self-use/main/iptv.txt → 72 条
+2026-12-31 21:40:29,844 - 获取 https://raw.githubusercontent.com/n3rddd/CTVLive/refs/heads/main/live.txt → 244 条
+2026-12-31 21:40:30,040 - 获取 https://raw.githubusercontent.com/xiongjian83/TvBox/refs/heads/main/live.txt → 752 条
+2026-12-31 21:40:30,200 - 获取 https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/live.txt → 1188 条
+2026-12-31 21:40:30,322 - 获取 https://raw.githubusercontent.com/alienlu/iptv/refs/heads/master/iptv.txt → 332 条
+2026-12-31 21:40:30,460 - 获取 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/台湾香港澳门2023.m3u → 151 条
+2026-12-31 21:40:30,596 - 获取 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/国内电视台2023.m3u8 → 286 条
+2026-12-31 21:40:30,725 - 获取 https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/轮播_华数.黑莓.NewTV.SiTV.CIBN.m3u → 43 条
+2026-12-31 21:40:30,837 - 获取 https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt → 0 条
+2026-12-31 21:40:30,958 - 拉取失败 https://raw.githubusercontent.com/yuanzl77/IPTV/refs/heads/main/live.txt: HTTP Error 404: Not Found
+2026-12-31 21:40:31,490 - 获取 https://2121.ccwu.cc → 1 条
+2026-12-31 21:40:41,778 - 拉取失败 https://jsnzkpg.us.ci/live.m3u: <urlopen error [Errno -3] Temporary failure in name resolution>
+2026-12-31 21:40:42,555 - 拉取失败 https://sports.de5.net/xiaohongshu/xhsworldcup.m3u: HTTP Error 403: Forbidden
+2026-12-31 21:40:47,582 - 拉取失败 http://rihou.cc:555/gggg.nzk: <urlopen error timed out>
+2026-12-31 21:40:48,395 - 获取 https://seep.eu.org/develop202.github.io/migu_video/interface.txt → 0 条
+2026-12-31 21:40:48,628 - 获取 https://yg.ygbox.de5.net/huya.php → 0 条
+2026-12-31 21:40:50,127 - 获取 https://ilook.epg.one/5CM5SY98BF24PL/2 → 4097 条
+2026-12-31 21:41:00,151 - 拉取失败 https://ha.msbot.dpdns.org/4gtv_api.php: <urlopen error [Errno -2] Name or service not known>
+2026-12-31 21:41:00,295 - 获取 https://iptv-org.github.io/iptv/index.m3u → 11202 条
+2026-12-31 21:41:00,426 - 获取 https://iptv.catvod.com/tv.m3u → 0 条
+2026-12-31 21:41:07,283 - 获取 https://xn--6orr3pi6g9uu.top/zb/zb.txt → 164387 条
+2026-12-31 21:41:07,413 - 拉取失败 https://live.freetv.top/douyuyqk.m3u: HTTP Error 403: Forbidden
+2026-12-31 21:41:07,731 - 获取 https://live.zhoujie218.top/tv/iptv4.txt → 350 条
+2026-12-31 21:41:12,779 - 拉取失败 https://t.freetv.fun/m3u/playlist.txt: The read operation timed out
+2026-12-31 21:41:17,811 - 拉取失败 https://t.freetv.fun/m3u/taiwan.txt: The read operation timed out
+2026-12-31 21:41:22,840 - 拉取失败 https://t.freetv.fun/m3u/hong_kong.txt: The read operation timed out
+2026-12-31 21:41:27,871 - 拉取失败 https://t.freetv.fun/m3u/macao.txt: The read operation timed out
+2026-12-31 21:41:32,902 - 拉取失败 https://t.freetv.fun/m3u/japan.txt: The read operation timed out
+2026-12-31 21:41:33,114 - 获取 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u → 152 条
+2026-12-31 21:41:33,318 - 获取 https://live.hacks.tools/tv/ipv4/categories/电影频道.m3u → 57 条
+2026-12-31 21:41:33,519 - 获取 https://live.hacks.tools/tv/ipv4/categories/儿童频道.m3u → 7 条
+2026-12-31 21:41:33,699 - 获取 https://live.hacks.tools/tv/ipv4/categories/纪录频道.m3u → 19 条
+2026-12-31 21:41:33,885 - 获取 https://live.hacks.tools/tv/ipv4/categories/其他频道.m3u → 8 条
+2026-12-31 21:41:34,056 - 获取 https://live.hacks.tools/tv/ipv4/categories/数字频道.m3u → 1 条
+2026-12-31 21:41:34,227 - 获取 https://live.hacks.tools/tv/ipv4/categories/体育频道.m3u → 1 条
+2026-12-31 21:41:34,425 - 获取 https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u → 13 条
+2026-12-31 21:41:34,614 - 获取 https://live.hacks.tools/tv/ipv4/categories/戏曲频道.m3u → 1 条
+2026-12-31 21:41:34,781 - 获取 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u → 8 条
+2026-12-31 21:41:34,959 - 获取 https://live.hacks.tools/tv/ipv4/categories/音乐频道.m3u → 1 条
+2026-12-31 21:41:35,154 - 获取 https://live.hacks.tools/tv/ipv4/categories/游戏频道.m3u → 1 条
+2026-12-31 21:41:35,344 - 获取 https://live.hacks.tools/tv/ipv4/categories/直播中国.m3u → 77 条
+2026-12-31 21:41:35,555 - 获取 https://live.hacks.tools/tv/ipv4/categories/综艺频道.m3u → 3 条
+2026-12-31 21:41:35,734 - 获取 https://live.hacks.tools/tv/ipv4/categories/解说频道.m3u → 2 条
+2026-12-31 21:41:35,940 - 获取 https://live.hacks.tools/tv/ipv6/categories/央视频道.m3u → 1 条
+2026-12-31 21:41:36,135 - 获取 https://live.hacks.tools/tv/ipv6/categories/地方频道.m3u → 4 条
+2026-12-31 21:41:36,325 - 获取 https://live.hacks.tools/tv/ipv6/categories/电影频道.m3u → 1 条
+2026-12-31 21:41:36,496 - 获取 https://live.hacks.tools/tv/ipv6/categories/儿童频道.m3u → 1 条
+2026-12-31 21:41:36,685 - 获取 https://live.hacks.tools/tv/ipv6/categories/其他频道.m3u → 1 条
+2026-12-31 21:41:36,872 - 获取 https://live.hacks.tools/tv/ipv6/categories/体育频道.m3u → 1 条
+2026-12-31 21:41:37,061 - 获取 https://live.hacks.tools/tv/ipv6/categories/卫视频道.m3u → 5 条
+2026-12-31 21:41:37,337 - 获取 https://live.iptv-free.com/iptv/categories/general.m3u → 2905 条
+2026-12-31 21:41:37,579 - 获取 https://live.iptv-free.com/iptv/categories/movies.m3u → 729 条
+2026-12-31 21:41:38,978 - 获取 https://tv.850930.xyz/kdsb.txt → 5336 条
+2026-12-31 21:41:39,202 - 获取 https://tv.850930.xyz/pix.m3u → 59 条
+2026-12-31 21:41:40,061 - 获取 https://live.zbds.org/tv/iptv4.txt → 0 条
+2026-12-31 21:41:40,309 - 获取 https://iptv.zsdc.eu.org/home/iptv.m3u8 → 165 条
+2026-12-31 21:41:45,361 - 拉取失败 https://freetv.fun/test_channels_original_new.txt: The read operation timed out
+2026-12-31 21:41:46,063 - 获取 https://jihulab.com/-/snippets/5265/raw/main/.txt → 1 条
+2026-12-31 21:41:47,533 - 拉取失败 https://cc-im-kefu-cos.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/d4fe44c5-107c-4511-af02-aa08fb10dff7/2024-04-25/2024-04-25_17:22:21/1714036941087/98644330/wexiptv.txt: HTTP Error 403: Forbidden
+2026-12-31 21:41:47,664 - 获取 https://m3u.ibert.me/txt/fmml_ipv6.txt → 82 条
+2026-12-31 21:41:47,782 - 获取 https://m3u.ibert.me/txt/ycl_iptv.txt → 96 条
+2026-12-31 21:41:47,965 - 获取 https://m3u.ibert.me/txt/y_g.txt → 123 条
+2026-12-31 21:41:48,335 - 获取 https://gitlab.com/p2v5/wangtv/-/raw/main/lunbo.txt → 483 条
+2026-12-31 21:41:50,764 - 获取 https://gitee.com/tushaoyong/live/raw/master/%E6%8E%A5%E5%8F%A3/IPV6.txt → 254 条
+2026-12-31 21:41:55,971 - 拉取失败 http://tot.totalh.net/tttt.txt: <urlopen error timed out>
+2026-12-31 21:41:56,187 - 黑名单跳过: 192942 | 待检测: 30775
+2026-12-31 21:41:56,187 - 开始检测 30775 个
+2026-12-31 21:41:57,161 - 进度 50/30775 | 有效 50 | 失败 0
+2026-12-31 21:41:57,902 - 进度 100/30775 | 有效 100 | 失败 0
+2026-12-31 21:41:58,777 - 进度 150/30775 | 有效 150 | 失败 0
+2026-12-31 21:41:59,319 - 进度 200/30775 | 有效 198 | 失败 2
+2026-12-31 21:42:00,338 - 进度 250/30775 | 有效 247 | 失败 3
+2026-12-31 21:42:01,001 - 进度 300/30775 | 有效 297 | 失败 3
+2026-12-31 21:42:01,673 - 进度 350/30775 | 有效 347 | 失败 3
+2026-12-31 21:42:02,298 - 进度 400/30775 | 有效 397 | 失败 3
+2026-12-31 21:42:03,073 - 进度 450/30775 | 有效 447 | 失败 3
+2026-12-31 21:42:04,358 - 进度 500/30775 | 有效 495 | 失败 5
+2026-12-31 21:42:05,518 - 进度 550/30775 | 有效 545 | 失败 5
+2026-12-31 21:42:06,466 - 进度 600/30775 | 有效 595 | 失败 5
+2026-12-31 21:42:07,397 - 进度 650/30775 | 有效 645 | 失败 5
+2026-12-31 21:42:08,429 - 进度 700/30775 | 有效 689 | 失败 9
+2026-12-31 21:42:09,439 - 进度 750/30775 | 有效 736 | 失败 12
+2026-12-31 21:42:10,565 - 进度 800/30775 | 有效 781 | 失败 16
+2026-12-31 21:42:11,598 - 进度 850/30775 | 有效 827 | 失败 20
+2026-12-31 21:42:12,446 - 进度 900/30775 | 有效 875 | 失败 21
+2026-12-31 21:42:13,339 - 进度 950/30775 | 有效 925 | 失败 21
+2026-12-31 21:42:14,325 - 进度 1000/30775 | 有效 973 | 失败 23
+2026-12-31 21:42:14,687 - 进度 1050/30775 | 有效 984 | 失败 62
+2026-12-31 21:42:14,787 - 进度 1100/30775 | 有效 990 | 失败 106
+2026-12-31 21:42:14,971 - 进度 1150/30775 | 有效 1004 | 失败 142
+2026-12-31 21:42:15,485 - 进度 1200/30775 | 有效 1050 | 失败 146
+2026-12-31 21:42:16,056 - 进度 1250/30775 | 有效 1099 | 失败 147
+2026-12-31 21:42:20,284 - 进度 1300/30775 | 有效 1120 | 失败 176
+2026-12-31 21:42:23,597 - 进度 1350/30775 | 有效 1120 | 失败 226
+2026-12-31 21:42:30,880 - 进度 1400/30775 | 有效 1120 | 失败 276
+2026-12-31 21:42:35,858 - 进度 1450/30775 | 有效 1120 | 失败 326
+2026-12-31 21:42:42,681 - 进度 1500/30775 | 有效 1123 | 失败 373
+2026-12-31 21:42:53,753 - 进度 1550/30775 | 有效 1134 | 失败 412
+2026-12-31 21:43:10,870 - 进度 1600/30775 | 有效 1134 | 失败 462
+2026-12-31 21:43:16,304 - 进度 1650/30775 | 有效 1134 | 失败 512
+2026-12-31 21:43:21,161 - 进度 1700/30775 | 有效 1134 | 失败 562
+2026-12-31 21:43:24,037 - 进度 1750/30775 | 有效 1134 | 失败 612
+2026-12-31 21:43:28,863 - 进度 1800/30775 | 有效 1134 | 失败 662
+2026-12-31 21:43:31,405 - 进度 1850/30775 | 有效 1156 | 失败 690
+2026-12-31 21:43:32,667 - 进度 1900/30775 | 有效 1196 | 失败 700
+2026-12-31 21:43:34,269 - 进度 1950/30775 | 有效 1246 | 失败 700
+2026-12-31 21:43:35,632 - 进度 2000/30775 | 有效 1296 | 失败 700
+2026-12-31 21:43:36,527 - 进度 2050/30775 | 有效 1314 | 失败 732
+2026-12-31 21:43:37,626 - 进度 2100/30775 | 有效 1364 | 失败 732
+2026-12-31 21:43:38,886 - 进度 2150/30775 | 有效 1409 | 失败 737
+2026-12-31 21:43:40,486 - 进度 2200/30775 | 有效 1459 | 失败 737
+2026-12-31 21:43:42,036 - 进度 2250/30775 | 有效 1508 | 失败 738
+2026-12-31 21:43:43,451 - 进度 2300/30775 | 有效 1558 | 失败 738
+2026-12-31 21:43:44,727 - 进度 2350/30775 | 有效 1608 | 失败 738
+2026-12-31 21:43:45,822 - 进度 2400/30775 | 有效 1658 | 失败 738
+2026-12-31 21:43:47,062 - 进度 2450/30775 | 有效 1708 | 失败 738
+2026-12-31 21:43:48,163 - 进度 2500/30775 | 有效 1758 | 失败 738
+2026-12-31 21:43:49,043 - 进度 2550/30775 | 有效 1807 | 失败 739
+2026-12-31 21:43:50,202 - 进度 2600/30775 | 有效 1855 | 失败 741
+2026-12-31 21:43:51,048 - 进度 2650/30775 | 有效 1905 | 失败 741
+2026-12-31 21:43:52,082 - 进度 2700/30775 | 有效 1955 | 失败 741
+2026-12-31 21:43:53,057 - 进度 2750/30775 | 有效 2005 | 失败 741
+2026-12-31 21:43:54,199 - 进度 2800/30775 | 有效 2055 | 失败 741
+2026-12-31 21:43:55,520 - 进度 2850/30775 | 有效 2105 | 失败 741
+2026-12-31 21:43:56,338 - 进度 2900/30775 | 有效 2155 | 失败 741
+2026-12-31 21:43:57,064 - 进度 2950/30775 | 有效 2184 | 失败 762
+2026-12-31 21:43:57,899 - 进度 3000/30775 | 有效 2217 | 失败 779
+2026-12-31 21:44:08,187 - 进度 3050/30775 | 有效 2256 | 失败 786
+2026-12-31 21:44:18,299 - 进度 3100/30775 | 有效 2262 | 失败 830
+2026-12-31 21:44:28,345 - 进度 3150/30775 | 有效 2262 | 失败 880
+2026-12-31 21:44:29,013 - 进度 3200/30775 | 有效 2262 | 失败 930
+2026-12-31 21:44:29,616 - 进度 3250/30775 | 有效 2262 | 失败 980
+2026-12-31 21:44:32,591 - 进度 3300/30775 | 有效 2262 | 失败 1030
+2026-12-31 21:44:37,830 - 进度 3350/30775 | 有效 2262 | 失败 1080
+2026-12-31 21:44:39,464 - 进度 3400/30775 | 有效 2296 | 失败 1096
+2026-12-31 21:44:40,560 - 进度 3450/30775 | 有效 2323 | 失败 1119
+2026-12-31 21:44:40,840 - 进度 3500/30775 | 有效 2364 | 失败 1128
+2026-12-31 21:44:41,556 - 进度 3550/30775 | 有效 2403 | 失败 1139
+2026-12-31 21:44:42,954 - 进度 3600/30775 | 有效 2448 | 失败 1144
+2026-12-31 21:44:44,442 - 进度 3650/30775 | 有效 2483 | 失败 1159
+2026-12-31 21:44:45,753 - 进度 3700/30775 | 有效 2506 | 失败 1186
+2026-12-31 21:44:46,946 - 进度 3750/30775 | 有效 2553 | 失败 1189
+2026-12-31 21:44:47,607 - 进度 3800/30775 | 有效 2593 | 失败 1199
+2026-12-31 21:44:48,290 - 进度 3850/30775 | 有效 2643 | 失败 1199
+2026-12-31 21:44:49,546 - 进度 3900/30775 | 有效 2674 | 失败 1218
+2026-12-31 21:44:51,471 - 进度 3950/30775 | 有效 2677 | 失败 1265
+2026-12-31 21:44:52,840 - 进度 4000/30775 | 有效 2679 | 失败 1313
+2026-12-31 21:44:54,080 - 进度 4050/30775 | 有效 2681 | 失败 1361
+2026-12-31 21:44:55,409 - 进度 4100/30775 | 有效 2682 | 失败 1410
+2026-12-31 21:44:56,787 - 进度 4150/30775 | 有效 2682 | 失败 1460
+2026-12-31 21:44:58,062 - 进度 4200/30775 | 有效 2683 | 失败 1509
+2026-12-31 21:44:59,251 - 进度 4250/30775 | 有效 2683 | 失败 1559
+2026-12-31 21:45:00,611 - 进度 4300/30775 | 有效 2683 | 失败 1609
+2026-12-31 21:45:01,450 - 进度 4350/30775 | 有效 2696 | 失败 1646
+2026-12-31 21:45:02,299 - 进度 4400/30775 | 有效 2744 | 失败 1648
+2026-12-31 21:45:03,182 - 进度 4450/30775 | 有效 2792 | 失败 1650
+2026-12-31 21:45:04,847 - 进度 4500/30775 | 有效 2829 | 失败 1663
+2026-12-31 21:45:05,599 - 进度 4550/30775 | 有效 2842 | 失败 1700
+2026-12-31 21:45:06,183 - 进度 4600/30775 | 有效 2844 | 失败 1748
+2026-12-31 21:45:06,750 - 进度 4650/30775 | 有效 2844 | 失败 1798
+2026-12-31 21:45:07,267 - 进度 4700/30775 | 有效 2844 | 失败 1848
+2026-12-31 21:45:07,794 - 进度 4750/30775 | 有效 2844 | 失败 1898
+2026-12-31 21:45:09,592 - 进度 4800/30775 | 有效 2847 | 失败 1945
+2026-12-31 21:45:10,962 - 进度 4850/30775 | 有效 2850 | 失败 1992
+2026-12-31 21:45:11,244 - 进度 4900/30775 | 有效 2854 | 失败 2038
+2026-12-31 21:45:11,728 - 进度 4950/30775 | 有效 2859 | 失败 2083
+2026-12-31 21:45:12,687 - 进度 5000/30775 | 有效 2861 | 失败 2131
+2026-12-31 21:45:13,963 - 进度 5050/30775 | 有效 2878 | 失败 2164
+2026-12-31 21:45:16,943 - 进度 5100/30775 | 有效 2908 | 失败 2184
+2026-12-31 21:45:18,509 - 进度 5150/30775 | 有效 2952 | 失败 2190
+2026-12-31 21:45:20,049 - 进度 5200/30775 | 有效 3002 | 失败 2190
+2026-12-31 21:45:20,730 - 进度 5250/30775 | 有效 3052 | 失败 2190
+2026-12-31 21:45:22,846 - 进度 5300/30775 | 有效 3091 | 失败 2201
+2026-12-31 21:45:24,097 - 进度 5350/30775 | 有效 3127 | 失败 2215
+2026-12-31 21:45:25,294 - 进度 5400/30775 | 有效 3166 | 失败 2226
+2026-12-31 21:45:26,367 - 进度 5450/30775 | 有效 3205 | 失败 2237
+2026-12-31 21:45:27,622 - 进度 5500/30775 | 有效 3246 | 失败 2246
+2026-12-31 21:45:28,480 - 进度 5550/30775 | 有效 3291 | 失败 2251
+2026-12-31 21:45:28,968 - 进度 5600/30775 | 有效 3340 | 失败 2252
+2026-12-31 21:45:30,011 - 进度 5650/30775 | 有效 3356 | 失败 2286
+2026-12-31 21:45:30,621 - 进度 5700/30775 | 有效 3399 | 失败 2293
+2026-12-31 21:45:31,325 - 进度 5750/30775 | 有效 3433 | 失败 2309
+2026-12-31 21:45:31,709 - 进度 5800/30775 | 有效 3443 | 失败 2349
+2026-12-31 21:45:33,227 - 进度 5850/30775 | 有效 3487 | 失败 2355
+2026-12-31 21:45:34,078 - 进度 5900/30775 | 有效 3531 | 失败 2361
+2026-12-31 21:45:34,702 - 进度 5950/30775 | 有效 3580 | 失败 2362
+2026-12-31 21:45:35,390 - 进度 6000/30775 | 有效 3619 | 失败 2373
+2026-12-31 21:45:36,279 - 进度 6050/30775 | 有效 3660 | 失败 2382
+2026-12-31 21:45:36,926 - 进度 6100/30775 | 有效 3708 | 失败 2384
+2026-12-31 21:45:37,934 - 进度 6150/30775 | 有效 3734 | 失败 2408
+2026-12-31 21:45:38,741 - 进度 6200/30775 | 有效 3741 | 失败 2451
+2026-12-31 21:45:39,552 - 进度 6250/30775 | 有效 3761 | 失败 2481
+2026-12-31 21:45:40,571 - 进度 6300/30775 | 有效 3801 | 失败 2491
+2026-12-31 21:45:41,021 - 进度 6350/30775 | 有效 3848 | 失败 2494
+2026-12-31 21:45:41,420 - 进度 6400/30775 | 有效 3898 | 失败 2494
+2026-12-31 21:45:42,377 - 进度 6450/30775 | 有效 3946 | 失败 2496
+2026-12-31 21:45:43,100 - 进度 6500/30775 | 有效 3972 | 失败 2520
+2026-12-31 21:45:43,628 - 进度 6550/30775 | 有效 3986 | 失败 2556
+2026-12-31 21:45:44,287 - 进度 6600/30775 | 有效 4018 | 失败 2574
+2026-12-31 21:45:45,178 - 进度 6650/30775 | 有效 4048 | 失败 2594
+2026-12-31 21:45:46,157 - 进度 6700/30775 | 有效 4096 | 失败 2596
+2026-12-31 21:45:47,400 - 进度 6750/30775 | 有效 4143 | 失败 2599
+2026-12-31 21:45:48,047 - 进度 6800/30775 | 有效 4191 | 失败 2601
+2026-12-31 21:45:48,850 - 进度 6850/30775 | 有效 4236 | 失败 2606
+2026-12-31 21:45:49,746 - 进度 6900/30775 | 有效 4286 | 失败 2606
+2026-12-31 21:45:50,501 - 进度 6950/30775 | 有效 4336 | 失败 2606
+2026-12-31 21:45:51,271 - 进度 7000/30775 | 有效 4385 | 失败 2607
+2026-12-31 21:45:52,051 - 进度 7050/30775 | 有效 4433 | 失败 2609
+2026-12-31 21:45:52,862 - 进度 7100/30775 | 有效 4482 | 失败 2610
+2026-12-31 21:45:54,261 - 进度 7150/30775 | 有效 4487 | 失败 2655
+2026-12-31 21:45:54,995 - 进度 7200/30775 | 有效 4487 | 失败 2705
+2026-12-31 21:45:55,652 - 进度 7250/30775 | 有效 4488 | 失败 2754
+2026-12-31 21:45:56,500 - 进度 7300/30775 | 有效 4497 | 失败 2795
+2026-12-31 21:45:57,884 - 进度 7350/30775 | 有效 4545 | 失败 2797
+2026-12-31 21:45:59,015 - 进度 7400/30775 | 有效 4588 | 失败 2804
+2026-12-31 21:46:00,438 - 进度 7450/30775 | 有效 4634 | 失败 2808
+2026-12-31 21:46:01,595 - 进度 7500/30775 | 有效 4674 | 失败 2818
+2026-12-31 21:46:02,965 - 进度 7550/30775 | 有效 4717 | 失败 2825
+2026-12-31 21:46:04,195 - 进度 7600/30775 | 有效 4763 | 失败 2829
+2026-12-31 21:46:05,647 - 进度 7650/30775 | 有效 4808 | 失败 2834
+2026-12-31 21:46:07,317 - 进度 7700/30775 | 有效 4840 | 失败 2852
+2026-12-31 21:46:08,251 - 进度 7750/30775 | 有效 4857 | 失败 2885
+2026-12-31 21:46:09,579 - 进度 7800/30775 | 有效 4890 | 失败 2902
+2026-12-31 21:46:10,810 - 进度 7850/30775 | 有效 4936 | 失败 2906
+2026-12-31 21:46:11,749 - 进度 7900/30775 | 有效 4979 | 失败 2913
+2026-12-31 21:46:12,448 - 进度 7950/30775 | 有效 5024 | 失败 2918
+2026-12-31 21:46:13,210 - 进度 8000/30775 | 有效 5036 | 失败 2956
+2026-12-31 21:46:13,822 - 进度 8050/30775 | 有效 5036 | 失败 3006
+2026-12-31 21:46:14,467 - 进度 8100/30775 | 有效 5036 | 失败 3056
+2026-12-31 21:46:14,997 - 进度 8150/30775 | 有效 5037 | 失败 3105
+2026-12-31 21:46:15,668 - 进度 8200/30775 | 有效 5041 | 失败 3151
+2026-12-31 21:46:27,927 - 进度 8250/30775 | 有效 5044 | 失败 3197
+2026-12-31 21:46:40,532 - 进度 8300/30775 | 有效 5044 | 失败 3247
+2026-12-31 21:46:45,378 - 进度 8350/30775 | 有效 5044 | 失败 3297
+2026-12-31 21:46:48,229 - 进度 8400/30775 | 有效 5044 | 失败 3347
+2026-12-31 21:46:50,528 - 进度 8450/30775 | 有效 5060 | 失败 3381
+2026-12-31 21:46:51,411 - 进度 8500/30775 | 有效 5105 | 失败 3386
+2026-12-31 21:46:52,405 - 进度 8550/30775 | 有效 5154 | 失败 3387
+2026-12-31 21:46:53,193 - 进度 8600/30775 | 有效 5194 | 失败 3397
+2026-12-31 21:46:55,761 - 进度 8650/30775 | 有效 5210 | 失败 3431
+2026-12-31 21:47:00,770 - 进度 8700/30775 | 有效 5213 | 失败 3478
+2026-12-31 21:47:04,033 - 进度 8750/30775 | 有效 5213 | 失败 3528
+2026-12-31 21:47:08,500 - 进度 8800/30775 | 有效 5213 | 失败 3578
+2026-12-31 21:47:13,286 - 进度 8850/30775 | 有效 5214 | 失败 3627
+2026-12-31 21:47:16,482 - 进度 8900/30775 | 有效 5214 | 失败 3677
+2026-12-31 21:47:21,006 - 进度 8950/30775 | 有效 5214 | 失败 3727
+2026-12-31 21:47:25,479 - 进度 9000/30775 | 有效 5215 | 失败 3776
+2026-12-31 21:47:28,804 - 进度 9050/30775 | 有效 5215 | 失败 3826
+2026-12-31 21:47:33,321 - 进度 9100/30775 | 有效 5219 | 失败 3872
+2026-12-31 21:47:37,236 - 进度 9150/30775 | 有效 5219 | 失败 3922
+2026-12-31 21:47:41,131 - 进度 9200/30775 | 有效 5219 | 失败 3972
+2026-12-31 21:47:45,843 - 进度 9250/30775 | 有效 5219 | 失败 4022
+2026-12-31 21:47:49,754 - 进度 9300/30775 | 有效 5219 | 失败 4072
+2026-12-31 21:47:53,651 - 进度 9350/30775 | 有效 5219 | 失败 4122
+2026-12-31 21:47:58,364 - 进度 9400/30775 | 有效 5219 | 失败 4172
+2026-12-31 21:48:02,268 - 进度 9450/30775 | 有效 5219 | 失败 4222
+2026-12-31 21:48:05,961 - 进度 9500/30775 | 有效 5227 | 失败 4264
+2026-12-31 21:48:06,773 - 进度 9550/30775 | 有效 5272 | 失败 4269
+2026-12-31 21:48:07,284 - 进度 9600/30775 | 有效 5321 | 失败 4270
+2026-12-31 21:48:07,977 - 进度 9650/30775 | 有效 5370 | 失败 4271
+2026-12-31 21:48:11,618 - 进度 9700/30775 | 有效 5383 | 失败 4308
+2026-12-31 21:48:16,922 - 进度 9750/30775 | 有效 5384 | 失败 4357
+2026-12-31 21:48:23,281 - 进度 9800/30775 | 有效 5386 | 失败 4405
+2026-12-31 21:48:28,289 - 进度 9850/30775 | 有效 5386 | 失败 4455
+2026-12-31 21:48:34,198 - 进度 9900/30775 | 有效 5389 | 失败 4502
+2026-12-31 21:48:44,020 - 进度 9950/30775 | 有效 5390 | 失败 4533
+2026-12-31 21:48:52,141 - 进度 10000/30775 | 有效 5390 | 失败 4573
+2026-12-31 21:48:56,765 - 进度 10050/30775 | 有效 5390 | 失败 4623
+2026-12-31 21:48:58,359 - 进度 10100/30775 | 有效 5390 | 失败 4673
+2026-12-31 21:49:02,539 - 进度 10150/30775 | 有效 5390 | 失败 4723
+2026-12-31 21:49:06,682 - 进度 10200/30775 | 有效 5390 | 失败 4773
+2026-12-31 21:49:08,376 - 进度 10250/30775 | 有效 5392 | 失败 4821
+2026-12-31 21:49:18,631 - 进度 10300/30775 | 有效 5395 | 失败 4868
+2026-12-31 21:49:31,256 - 进度 10350/30775 | 有效 5397 | 失败 4916
+2026-12-31 21:49:39,595 - 进度 10400/30775 | 有效 5397 | 失败 4966
+2026-12-31 21:49:51,208 - 进度 10450/30775 | 有效 5397 | 失败 5016
+2026-12-31 21:50:10,616 - 进度 10500/30775 | 有效 5397 | 失败 5066
+2026-12-31 21:50:23,272 - 进度 10550/30775 | 有效 5397 | 失败 5116
+2026-12-31 21:50:34,449 - 进度 10600/30775 | 有效 5400 | 失败 5163
+2026-12-31 21:50:39,923 - 进度 10650/30775 | 有效 5411 | 失败 5202
+2026-12-31 21:50:43,645 - 进度 10700/30775 | 有效 5415 | 失败 5248
+2026-12-31 21:50:47,738 - 进度 10750/30775 | 有效 5418 | 失败 5295
+2026-12-31 21:50:51,627 - 进度 10800/30775 | 有效 5425 | 失败 5338
+2026-12-31 21:50:56,107 - 进度 10850/30775 | 有效 5427 | 失败 5386
+2026-12-31 21:51:00,255 - 进度 10900/30775 | 有效 5429 | 失败 5434
+2026-12-31 21:51:03,676 - 进度 10950/30775 | 有效 5438 | 失败 5475
+2026-12-31 21:51:07,566 - 进度 11000/30775 | 有效 5442 | 失败 5521
+2026-12-31 21:51:10,436 - 进度 11050/30775 | 有效 5457 | 失败 5556
+2026-12-31 21:51:13,611 - 进度 11100/30775 | 有效 5471 | 失败 5592
+2026-12-31 21:51:18,398 - 进度 11150/30775 | 有效 5480 | 失败 5633
+2026-12-31 21:51:24,108 - 进度 11200/30775 | 有效 5492 | 失败 5671
+2026-12-31 21:51:26,815 - 进度 11250/30775 | 有效 5505 | 失败 5708
+2026-12-31 21:51:29,964 - 进度 11300/30775 | 有效 5516 | 失败 5747
+2026-12-31 21:51:33,681 - 进度 11350/30775 | 有效 5520 | 失败 5793
+2026-12-31 21:51:37,347 - 进度 11400/30775 | 有效 5524 | 失败 5839
+2026-12-31 21:51:41,656 - 进度 11450/30775 | 有效 5529 | 失败 5884
+2026-12-31 21:51:45,647 - 进度 11500/30775 | 有效 5533 | 失败 5930
+2026-12-31 21:51:50,188 - 进度 11550/30775 | 有效 5538 | 失败 5975
+2026-12-31 21:51:55,197 - 进度 11600/30775 | 有效 5544 | 失败 6019
+2026-12-31 21:52:02,232 - 进度 11650/30775 | 有效 5547 | 失败 6066
+2026-12-31 21:52:07,434 - 进度 11700/30775 | 有效 5553 | 失败 6110
+2026-12-31 21:52:14,762 - 进度 11750/30775 | 有效 5558 | 失败 6155
+2026-12-31 21:52:21,733 - 进度 11800/30775 | 有效 5566 | 失败 6197
+2026-12-31 21:52:25,034 - 进度 11850/30775 | 有效 5579 | 失败 6234
+2026-12-31 21:52:26,712 - 进度 11900/30775 | 有效 5614 | 失败 6249
+2026-12-31 21:52:34,976 - 进度 11950/30775 | 有效 5630 | 失败 6267
+2026-12-31 21:52:44,447 - 进度 12000/30775 | 有效 5630 | 失败 6284
+2026-12-31 21:52:45,183 - 进度 12050/30775 | 有效 5656 | 失败 6308
+2026-12-31 21:52:49,415 - 进度 12100/30775 | 有效 5669 | 失败 6345
+2026-12-31 21:52:52,766 - 进度 12150/30775 | 有效 5669 | 失败 6395
+2026-12-31 21:52:57,023 - 进度 12200/30775 | 有效 5670 | 失败 6444
+2026-12-31 21:53:00,740 - 进度 12250/30775 | 有效 5672 | 失败 6492
+2026-12-31 21:53:05,233 - 进度 12300/30775 | 有效 5673 | 失败 6541
+2026-12-31 21:53:09,480 - 进度 12350/30775 | 有效 5674 | 失败 6590
+2026-12-31 21:53:13,121 - 进度 12400/30775 | 有效 5674 | 失败 6640
+2026-12-31 21:53:17,482 - 进度 12450/30775 | 有效 5674 | 失败 6690
+2026-12-31 21:53:21,995 - 进度 12500/30775 | 有效 5674 | 失败 6740
+2026-12-31 21:53:25,600 - 进度 12550/30775 | 有效 5674 | 失败 6790
+2026-12-31 21:53:29,915 - 进度 12600/30775 | 有效 5674 | 失败 6840
+2026-12-31 21:53:34,486 - 进度 12650/30775 | 有效 5674 | 失败 6890
+2026-12-31 21:53:37,921 - 进度 12700/30775 | 有效 5675 | 失败 6939
+2026-12-31 21:53:42,120 - 进度 12750/30775 | 有效 5676 | 失败 6988
+2026-12-31 21:53:46,347 - 进度 12800/30775 | 有效 5676 | 失败 7038
+2026-12-31 21:53:50,331 - 进度 12850/30775 | 有效 5677 | 失败 7087
+2026-12-31 21:53:54,566 - 进度 12900/30775 | 有效 5677 | 失败 7137
+2026-12-31 21:53:58,310 - 进度 12950/30775 | 有效 5678 | 失败 7186
+2026-12-31 21:54:02,803 - 进度 13000/30775 | 有效 5678 | 失败 7236
+2026-12-31 21:54:07,023 - 进度 13050/30775 | 有效 5680 | 失败 7284
+2026-12-31 21:54:10,725 - 进度 13100/30775 | 有效 5681 | 失败 7333
+2026-12-31 21:54:14,987 - 进度 13150/30775 | 有效 5682 | 失败 7382
+2026-12-31 21:54:19,019 - 进度 13200/30775 | 有效 5683 | 失败 7431
+2026-12-31 21:54:23,213 - 进度 13250/30775 | 有效 5683 | 失败 7481
+2026-12-31 21:54:27,171 - 进度 13300/30775 | 有效 5685 | 失败 7529
+2026-12-31 21:54:31,019 - 进度 13350/30775 | 有效 5685 | 失败 7579
+2026-12-31 21:54:35,371 - 进度 13400/30775 | 有效 5687 | 失败 7627
+2026-12-31 21:54:39,383 - 进度 13450/30775 | 有效 5687 | 失败 7677
+2026-12-31 21:54:43,307 - 进度 13500/30775 | 有效 5688 | 失败 7726
+2026-12-31 21:54:47,578 - 进度 13550/30775 | 有效 5688 | 失败 7776
+2026-12-31 21:54:51,472 - 进度 13600/30775 | 有效 5689 | 失败 7825
+2026-12-31 21:54:55,756 - 进度 13650/30775 | 有效 5689 | 失败 7875
+2026-12-31 21:54:59,613 - 进度 13700/30775 | 有效 5691 | 失败 7923
+2026-12-31 21:55:03,699 - 进度 13750/30775 | 有效 5691 | 失败 7973
+2026-12-31 21:55:07,921 - 进度 13800/30775 | 有效 5691 | 失败 8023
+2026-12-31 21:55:12,101 - 进度 13850/30775 | 有效 5691 | 失败 8073
+2026-12-31 21:55:16,216 - 进度 13900/30775 | 有效 5691 | 失败 8123
+2026-12-31 21:55:20,437 - 进度 13950/30775 | 有效 5691 | 失败 8173
+2026-12-31 21:55:24,353 - 进度 14000/30775 | 有效 5692 | 失败 8222
+2026-12-31 21:55:28,429 - 进度 14050/30775 | 有效 5692 | 失败 8272
+2026-12-31 21:55:32,636 - 进度 14100/30775 | 有效 5693 | 失败 8321
+2026-12-31 21:55:36,832 - 进度 14150/30775 | 有效 5693 | 失败 8371
+2026-12-31 21:55:40,881 - 进度 14200/30775 | 有效 5693 | 失败 8421
+2026-12-31 21:55:45,153 - 进度 14250/30775 | 有效 5693 | 失败 8471
+2026-12-31 21:55:49,200 - 进度 14300/30775 | 有效 5693 | 失败 8521
+2026-12-31 21:55:53,331 - 进度 14350/30775 | 有效 5693 | 失败 8571
+2026-12-31 21:55:57,286 - 进度 14400/30775 | 有效 5693 | 失败 8621
+2026-12-31 21:56:01,545 - 进度 14450/30775 | 有效 5694 | 失败 8670
+2026-12-31 21:56:05,552 - 进度 14500/30775 | 有效 5694 | 失败 8720
+2026-12-31 21:56:09,730 - 进度 14550/30775 | 有效 5696 | 失败 8768
+2026-12-31 21:56:13,824 - 进度 14600/30775 | 有效 5697 | 失败 8817
+2026-12-31 21:56:17,716 - 进度 14650/30775 | 有效 5697 | 失败 8867
+2026-12-31 21:56:22,146 - 进度 14700/30775 | 有效 5698 | 失败 8916
+2026-12-31 21:56:26,001 - 进度 14750/30775 | 有效 5698 | 失败 8966
+2026-12-31 21:56:29,825 - 进度 14800/30775 | 有效 5701 | 失败 9013
+2026-12-31 21:56:34,125 - 进度 14850/30775 | 有效 5701 | 失败 9063
+2026-12-31 21:56:38,093 - 进度 14900/30775 | 有效 5701 | 失败 9113
+2026-12-31 21:56:42,293 - 进度 14950/30775 | 有效 5702 | 失败 9162
+2026-12-31 21:56:46,593 - 进度 15000/30775 | 有效 5702 | 失败 9212
+2026-12-31 21:56:50,243 - 进度 15050/30775 | 有效 5704 | 失败 9260
+2026-12-31 21:56:54,618 - 进度 15100/30775 | 有效 5704 | 失败 9310
+2026-12-31 21:56:58,906 - 进度 15150/30775 | 有效 5704 | 失败 9360
+2026-12-31 21:57:02,646 - 进度 15200/30775 | 有效 5706 | 失败 9408
+2026-12-31 21:57:06,766 - 进度 15250/30775 | 有效 5707 | 失败 9457
+2026-12-31 21:57:10,989 - 进度 15300/30775 | 有效 5707 | 失败 9507
+2026-12-31 21:57:15,145 - 进度 15350/30775 | 有效 5707 | 失败 9557
+2026-12-31 21:57:19,285 - 进度 15400/30775 | 有效 5707 | 失败 9607
+2026-12-31 21:57:23,507 - 进度 15450/30775 | 有效 5707 | 失败 9657
+2026-12-31 21:57:27,663 - 进度 15500/30775 | 有效 5707 | 失败 9707
+2026-12-31 21:57:31,754 - 进度 15550/30775 | 有效 5707 | 失败 9757
+2026-12-31 21:57:35,680 - 进度 15600/30775 | 有效 5707 | 失败 9807
+2026-12-31 21:57:39,912 - 进度 15650/30775 | 有效 5708 | 失败 9856
+2026-12-31 21:57:44,185 - 进度 15700/30775 | 有效 5708 | 失败 9906
+2026-12-31 21:57:47,821 - 进度 15750/30775 | 有效 5710 | 失败 9954
+2026-12-31 21:57:52,352 - 进度 15800/30775 | 有效 5711 | 失败 10003
+2026-12-31 21:57:56,607 - 进度 15850/30775 | 有效 5711 | 失败 10053
+2026-12-31 21:58:00,326 - 进度 15900/30775 | 有效 5711 | 失败 10103
+2026-12-31 21:58:04,873 - 进度 15950/30775 | 有效 5711 | 失败 10153
+2026-12-31 21:58:09,012 - 进度 16000/30775 | 有效 5712 | 失败 10202
+2026-12-31 21:58:12,815 - 进度 16050/30775 | 有效 5712 | 失败 10252
+2026-12-31 21:58:17,244 - 进度 16100/30775 | 有效 5712 | 失败 10302
+2026-12-31 21:58:20,742 - 进度 16150/30775 | 有效 5714 | 失败 10350
+2026-12-31 21:58:25,038 - 进度 16200/30775 | 有效 5715 | 失败 10399
+2026-12-31 21:58:29,449 - 进度 16250/30775 | 有效 5715 | 失败 10449
+2026-12-31 21:58:32,951 - 进度 16300/30775 | 有效 5715 | 失败 10499
+2026-12-31 21:58:37,539 - 进度 16350/30775 | 有效 5715 | 失败 10549
+2026-12-31 21:58:41,596 - 进度 16400/30775 | 有效 5715 | 失败 10599
+2026-12-31 21:58:45,400 - 进度 16450/30775 | 有效 5715 | 失败 10649
+2026-12-31 21:58:50,011 - 进度 16500/30775 | 有效 5716 | 失败 10698
+2026-12-31 21:58:53,651 - 进度 16550/30775 | 有效 5716 | 失败 10748
+2026-12-31 21:58:57,923 - 进度 16600/30775 | 有效 5716 | 失败 10798
+2026-12-31 21:59:02,308 - 进度 16650/30775 | 有效 5717 | 失败 10847
+2026-12-31 21:59:06,174 - 进度 16700/30775 | 有效 5717 | 失败 10897
+2026-12-31 21:59:10,440 - 进度 16750/30775 | 有效 5717 | 失败 10947
+2026-12-31 21:59:14,795 - 进度 16800/30775 | 有效 5717 | 失败 10997
+2026-12-31 21:59:18,697 - 进度 16850/30775 | 有效 5717 | 失败 11047
+2026-12-31 21:59:22,825 - 进度 16900/30775 | 有效 5719 | 失败 11095
+2026-12-31 21:59:27,153 - 进度 16950/30775 | 有效 5719 | 失败 11145
+2026-12-31 21:59:30,876 - 进度 17000/30775 | 有效 5719 | 失败 11195
+2026-12-31 21:59:34,825 - 进度 17050/30775 | 有效 5725 | 失败 11239
+2026-12-31 21:59:38,730 - 进度 17100/30775 | 有效 5725 | 失败 11289
+2026-12-31 21:59:42,990 - 进度 17150/30775 | 有效 5725 | 失败 11339
+2026-12-31 21:59:47,342 - 进度 17200/30775 | 有效 5725 | 失败 11389
+2026-12-31 21:59:51,251 - 进度 17250/30775 | 有效 5725 | 失败 11439
+2026-12-31 21:59:55,361 - 进度 17300/30775 | 有效 5725 | 失败 11489
+2026-12-31 21:59:59,816 - 进度 17350/30775 | 有效 5725 | 失败 11539
+2026-12-31 22:00:03,772 - 进度 17400/30775 | 有效 5725 | 失败 11589
+2026-12-31 22:00:07,878 - 进度 17450/30775 | 有效 5725 | 失败 11639
+2026-12-31 22:00:12,325 - 进度 17500/30775 | 有效 5725 | 失败 11689
+2026-12-31 22:00:15,934 - 进度 17550/30775 | 有效 5725 | 失败 11739
+2026-12-31 22:00:20,389 - 进度 17600/30775 | 有效 5725 | 失败 11789
+2026-12-31 22:00:24,860 - 进度 17650/30775 | 有效 5725 | 失败 11839
+2026-12-31 22:00:28,252 - 进度 17700/30775 | 有效 5731 | 失败 11883
+2026-12-31 22:00:28,786 - 进度 17750/30775 | 有效 5775 | 失败 11889
+2026-12-31 22:00:29,471 - 进度 17800/30775 | 有效 5817 | 失败 11897
+2026-12-31 22:00:30,135 - 进度 17850/30775 | 有效 5864 | 失败 11900
+2026-12-31 22:00:44,885 - 进度 17900/30775 | 有效 5865 | 失败 11905
+2026-12-31 22:00:54,912 - 进度 17950/30775 | 有效 5865 | 失败 11909
+2026-12-31 22:01:04,952 - 进度 18000/30775 | 有效 5865 | 失败 11942
+2026-12-31 22:01:10,542 - 进度 18050/30775 | 有效 5865 | 失败 11992
+2026-12-31 22:01:14,874 - 进度 18100/30775 | 有效 5865 | 失败 12042
+2026-12-31 22:01:15,853 - 进度 18150/30775 | 有效 5865 | 失败 12092
+2026-12-31 22:01:19,925 - 进度 18200/30775 | 有效 5865 | 失败 12142
+2026-12-31 22:01:23,977 - 进度 18250/30775 | 有效 5865 | 失败 12192
+2026-12-31 22:01:28,372 - 进度 18300/30775 | 有效 5865 | 失败 12242
+2026-12-31 22:01:30,878 - 进度 18350/30775 | 有效 5865 | 失败 12292
+2026-12-31 22:01:41,603 - 进度 18400/30775 | 有效 5870 | 失败 12337
+2026-12-31 22:01:50,290 - 进度 18450/30775 | 有效 5876 | 失败 12381
+2026-12-31 22:02:03,477 - 进度 18500/30775 | 有效 5877 | 失败 12430
+2026-12-31 22:02:13,765 - 进度 18550/30775 | 有效 5879 | 失败 12478
+2026-12-31 22:02:22,938 - 进度 18600/30775 | 有效 5879 | 失败 12528
+2026-12-31 22:02:26,625 - 进度 18650/30775 | 有效 5879 | 失败 12578
+2026-12-31 22:02:38,696 - 进度 18700/30775 | 有效 5879 | 失败 12628
+2026-12-31 22:02:57,979 - 进度 18750/30775 | 有效 5879 | 失败 12678
+2026-12-31 22:03:16,709 - 进度 18800/30775 | 有效 5879 | 失败 12728
+2026-12-31 22:03:28,699 - 进度 18850/30775 | 有效 5879 | 失败 12778
+2026-12-31 22:03:47,871 - 进度 18900/30775 | 有效 5879 | 失败 12828
+2026-12-31 22:03:58,914 - 进度 18950/30775 | 有效 5879 | 失败 12878
+2026-12-31 22:04:18,744 - 进度 19000/30775 | 有效 5879 | 失败 12928
+2026-12-31 22:04:37,920 - 进度 19050/30775 | 有效 5879 | 失败 12978
+2026-12-31 22:04:48,967 - 进度 19100/30775 | 有效 5879 | 失败 13028
+2026-12-31 22:05:07,982 - 进度 19150/30775 | 有效 5879 | 失败 13078
+2026-12-31 22:05:19,229 - 进度 19200/30775 | 有效 5881 | 失败 13126
+2026-12-31 22:05:29,748 - 进度 19250/30775 | 有效 5882 | 失败 13175
+2026-12-31 22:05:37,719 - 进度 19300/30775 | 有效 5890 | 失败 13197
+2026-12-31 22:05:48,294 - 进度 19350/30775 | 有效 5908 | 失败 13218
+2026-12-31 22:05:53,790 - 进度 19400/30775 | 有效 5911 | 失败 13265
+2026-12-31 22:06:00,715 - 进度 19450/30775 | 有效 5917 | 失败 13309
+2026-12-31 22:06:03,685 - 进度 19500/30775 | 有效 5917 | 失败 13359
+2026-12-31 22:06:13,991 - 进度 19550/30775 | 有效 5917 | 失败 13409
+2026-12-31 22:06:20,933 - 进度 19600/30775 | 有效 5917 | 失败 13459
+2026-12-31 22:06:27,592 - 进度 19650/30775 | 有效 5917 | 失败 13509
+2026-12-31 22:06:36,964 - 进度 19700/30775 | 有效 5917 | 失败 13559
+2026-12-31 22:06:46,618 - 进度 19750/30775 | 有效 5917 | 失败 13609
+2026-12-31 22:06:56,667 - 进度 19800/30775 | 有效 5917 | 失败 13659
+2026-12-31 22:07:02,023 - 进度 19850/30775 | 有效 5917 | 失败 13708
+2026-12-31 22:07:06,467 - 进度 19900/30775 | 有效 5917 | 失败 13758
+2026-12-31 22:07:11,158 - 进度 19950/30775 | 有效 5917 | 失败 13808
+2026-12-31 22:07:13,674 - 进度 20000/30775 | 有效 5917 | 失败 13858
+2026-12-31 22:07:27,577 - 进度 20050/30775 | 有效 5917 | 失败 13908
+2026-12-31 22:07:33,314 - 进度 20100/30775 | 有效 5937 | 失败 13926
+2026-12-31 22:07:35,031 - 进度 20150/30775 | 有效 5980 | 失败 13932
+2026-12-31 22:07:36,728 - 进度 20200/30775 | 有效 6020 | 失败 13939
+2026-12-31 22:07:37,900 - 进度 20250/30775 | 有效 6066 | 失败 13940
+2026-12-31 22:07:38,878 - 进度 20300/30775 | 有效 6114 | 失败 13940
+2026-12-31 22:07:39,916 - 进度 20350/30775 | 有效 6164 | 失败 13940
+2026-12-31 22:07:40,855 - 进度 20400/30775 | 有效 6214 | 失败 13940
+2026-12-31 22:07:41,824 - 进度 20450/30775 | 有效 6264 | 失败 13940
+2026-12-31 22:07:42,816 - 进度 20500/30775 | 有效 6314 | 失败 13940
+2026-12-31 22:07:43,757 - 进度 20550/30775 | 有效 6364 | 失败 13940
+2026-12-31 22:07:45,540 - 进度 20600/30775 | 有效 6414 | 失败 13940
+2026-12-31 22:07:46,333 - 进度 20650/30775 | 有效 6464 | 失败 13940
+2026-12-31 22:07:47,520 - 进度 20700/30775 | 有效 6514 | 失败 13940
+2026-12-31 22:07:48,353 - 进度 20750/30775 | 有效 6564 | 失败 13940
+2026-12-31 22:07:49,299 - 进度 20800/30775 | 有效 6614 | 失败 13940
+2026-12-31 22:07:50,323 - 进度 20850/30775 | 有效 6664 | 失败 13940
+2026-12-31 22:07:55,133 - 进度 20900/30775 | 有效 6676 | 失败 13978
+2026-12-31 22:07:57,967 - 进度 20950/30775 | 有效 6676 | 失败 14028
+2026-12-31 22:08:02,838 - 进度 21000/30775 | 有效 6676 | 失败 14078
+2026-12-31 22:08:07,647 - 进度 21050/30775 | 有效 6676 | 失败 14128
+2026-12-31 22:08:10,483 - 进度 21100/30775 | 有效 6676 | 失败 14178
+2026-12-31 22:08:15,355 - 进度 21150/30775 | 有效 6676 | 失败 14228
+2026-12-31 22:08:17,996 - 进度 21200/30775 | 有效 6686 | 失败 14268
+2026-12-31 22:08:21,533 - 进度 21250/30775 | 有效 6703 | 失败 14301
+2026-12-31 22:08:23,513 - 进度 21300/30775 | 有效 6736 | 失败 14318
+2026-12-31 22:08:24,554 - 进度 21350/30775 | 有效 6778 | 失败 14326
+2026-12-31 22:08:25,349 - 进度 21400/30775 | 有效 6825 | 失败 14329
+2026-12-31 22:08:25,885 - 进度 21450/30775 | 有效 6873 | 失败 14331
+2026-12-31 22:08:26,689 - 进度 21500/30775 | 有效 6923 | 失败 14331
+2026-12-31 22:08:27,797 - 进度 21550/30775 | 有效 6973 | 失败 14331
+2026-12-31 22:08:28,720 - 进度 21600/30775 | 有效 7017 | 失败 14337
+2026-12-31 22:08:29,676 - 进度 21650/30775 | 有效 7058 | 失败 14346
+2026-12-31 22:08:31,354 - 进度 21700/30775 | 有效 7103 | 失败 14351
+2026-12-31 22:08:32,329 - 进度 21750/30775 | 有效 7148 | 失败 14356
+2026-12-31 22:08:33,516 - 进度 21800/30775 | 有效 7196 | 失败 14358
+2026-12-31 22:08:34,301 - 进度 21850/30775 | 有效 7234 | 失败 14370
+2026-12-31 22:08:35,408 - 进度 21900/30775 | 有效 7280 | 失败 14374
+2026-12-31 22:08:36,453 - 进度 21950/30775 | 有效 7314 | 失败 14390
+2026-12-31 22:08:37,546 - 进度 22000/30775 | 有效 7354 | 失败 14400
+2026-12-31 22:08:38,426 - 进度 22050/30775 | 有效 7395 | 失败 14409
+2026-12-31 22:08:39,625 - 进度 22100/30775 | 有效 7442 | 失败 14412
+2026-12-31 22:08:40,750 - 进度 22150/30775 | 有效 7490 | 失败 14414
+2026-12-31 22:08:41,706 - 进度 22200/30775 | 有效 7533 | 失败 14421
+2026-12-31 22:08:42,995 - 进度 22250/30775 | 有效 7578 | 失败 14426
+2026-12-31 22:08:43,745 - 进度 22300/30775 | 有效 7620 | 失败 14434
+2026-12-31 22:08:44,266 - 进度 22350/30775 | 有效 7666 | 失败 14438
+2026-12-31 22:08:45,175 - 进度 22400/30775 | 有效 7711 | 失败 14443
+2026-12-31 22:08:45,956 - 进度 22450/30775 | 有效 7757 | 失败 14447
+2026-12-31 22:08:46,850 - 进度 22500/30775 | 有效 7801 | 失败 14453
+2026-12-31 22:08:47,694 - 进度 22550/30775 | 有效 7849 | 失败 14455
+2026-12-31 22:08:48,531 - 进度 22600/30775 | 有效 7896 | 失败 14458
+2026-12-31 22:08:49,380 - 进度 22650/30775 | 有效 7934 | 失败 14470
+2026-12-31 22:08:50,327 - 进度 22700/30775 | 有效 7970 | 失败 14484
+2026-12-31 22:08:51,561 - 进度 22750/30775 | 有效 8016 | 失败 14488
+2026-12-31 22:08:52,727 - 进度 22800/30775 | 有效 8061 | 失败 14493
+2026-12-31 22:08:53,802 - 进度 22850/30775 | 有效 8101 | 失败 14503
+2026-12-31 22:08:54,849 - 进度 22900/30775 | 有效 8141 | 失败 14513
+2026-12-31 22:08:55,843 - 进度 22950/30775 | 有效 8184 | 失败 14520
+2026-12-31 22:08:56,619 - 进度 23000/30775 | 有效 8225 | 失败 14529
+2026-12-31 22:08:57,566 - 进度 23050/30775 | 有效 8269 | 失败 14535
+2026-12-31 22:08:58,498 - 进度 23100/30775 | 有效 8315 | 失败 14539
+2026-12-31 22:08:58,941 - 进度 23150/30775 | 有效 8340 | 失败 14564
+2026-12-31 22:08:59,750 - 进度 23200/30775 | 有效 8388 | 失败 14566
+2026-12-31 22:09:00,627 - 进度 23250/30775 | 有效 8438 | 失败 14566
+2026-12-31 22:09:01,923 - 进度 23300/30775 | 有效 8483 | 失败 14571
+2026-12-31 22:09:02,757 - 进度 23350/30775 | 有效 8528 | 失败 14576
+2026-12-31 22:09:03,839 - 进度 23400/30775 | 有效 8572 | 失败 14582
+2026-12-31 22:09:04,811 - 进度 23450/30775 | 有效 8617 | 失败 14587
+2026-12-31 22:09:05,695 - 进度 23500/30775 | 有效 8660 | 失败 14594
+2026-12-31 22:09:06,661 - 进度 23550/30775 | 有效 8702 | 失败 14602
+2026-12-31 22:09:07,655 - 进度 23600/30775 | 有效 8743 | 失败 14611
+2026-12-31 22:09:08,634 - 进度 23650/30775 | 有效 8790 | 失败 14614
+2026-12-31 22:09:09,399 - 进度 23700/30775 | 有效 8833 | 失败 14621
+2026-12-31 22:09:10,375 - 进度 23750/30775 | 有效 8877 | 失败 14627
+2026-12-31 22:09:11,819 - 进度 23800/30775 | 有效 8924 | 失败 14630
+2026-12-31 22:09:12,761 - 进度 23850/30775 | 有效 8964 | 失败 14640
+2026-12-31 22:09:13,769 - 进度 23900/30775 | 有效 9012 | 失败 14642
+2026-12-31 22:09:14,861 - 进度 23950/30775 | 有效 9061 | 失败 14643
+2026-12-31 22:09:15,699 - 进度 24000/30775 | 有效 9106 | 失败 14648
+2026-12-31 22:09:16,785 - 进度 24050/30775 | 有效 9148 | 失败 14656
+2026-12-31 22:09:17,933 - 进度 24100/30775 | 有效 9193 | 失败 14661
+2026-12-31 22:09:18,642 - 进度 24150/30775 | 有效 9237 | 失败 14667
+2026-12-31 22:09:19,284 - 进度 24200/30775 | 有效 9280 | 失败 14674
+2026-12-31 22:09:20,266 - 进度 24250/30775 | 有效 9318 | 失败 14686
+2026-12-31 22:09:21,157 - 进度 24300/30775 | 有效 9360 | 失败 14694
+2026-12-31 22:09:21,894 - 进度 24350/30775 | 有效 9402 | 失败 14702
+2026-12-31 22:09:22,628 - 进度 24400/30775 | 有效 9439 | 失败 14715
+2026-12-31 22:09:23,435 - 进度 24450/30775 | 有效 9483 | 失败 14721
+2026-12-31 22:09:24,477 - 进度 24500/30775 | 有效 9526 | 失败 14728
+2026-12-31 22:09:25,275 - 进度 24550/30775 | 有效 9572 | 失败 14732
+2026-12-31 22:09:26,099 - 进度 24600/30775 | 有效 9610 | 失败 14744
+2026-12-31 22:09:26,932 - 进度 24650/30775 | 有效 9653 | 失败 14751
+2026-12-31 22:09:27,852 - 进度 24700/30775 | 有效 9698 | 失败 14756
+2026-12-31 22:09:28,788 - 进度 24750/30775 | 有效 9747 | 失败 14757
+2026-12-31 22:09:29,715 - 进度 24800/30775 | 有效 9791 | 失败 14763
+2026-12-31 22:09:30,651 - 进度 24850/30775 | 有效 9838 | 失败 14766
+2026-12-31 22:09:31,514 - 进度 24900/30775 | 有效 9883 | 失败 14771
+2026-12-31 22:09:32,353 - 进度 24950/30775 | 有效 9930 | 失败 14774
+2026-12-31 22:09:33,311 - 进度 25000/30775 | 有效 9972 | 失败 14782
+2026-12-31 22:09:34,377 - 进度 25050/30775 | 有效 10015 | 失败 14789
+2026-12-31 22:09:35,399 - 进度 25100/30775 | 有效 10061 | 失败 14793
+2026-12-31 22:09:36,319 - 进度 25150/30775 | 有效 10108 | 失败 14796
+2026-12-31 22:09:37,061 - 进度 25200/30775 | 有效 10149 | 失败 14805
+2026-12-31 22:09:38,034 - 进度 25250/30775 | 有效 10196 | 失败 14808
+2026-12-31 22:09:38,889 - 进度 25300/30775 | 有效 10243 | 失败 14811
+2026-12-31 22:09:40,050 - 进度 25350/30775 | 有效 10288 | 失败 14816
+2026-12-31 22:09:41,060 - 进度 25400/30775 | 有效 10331 | 失败 14823
+2026-12-31 22:09:42,056 - 进度 25450/30775 | 有效 10376 | 失败 14828
+2026-12-31 22:09:43,197 - 进度 25500/30775 | 有效 10423 | 失败 14831
+2026-12-31 22:09:44,147 - 进度 25550/30775 | 有效 10471 | 失败 14833
+2026-12-31 22:09:45,379 - 进度 25600/30775 | 有效 10518 | 失败 14836
+2026-12-31 22:09:46,143 - 进度 25650/30775 | 有效 10552 | 失败 14852
+2026-12-31 22:09:47,242 - 进度 25700/30775 | 有效 10596 | 失败 14858
+2026-12-31 22:09:48,052 - 进度 25750/30775 | 有效 10631 | 失败 14873
+2026-12-31 22:09:48,890 - 进度 25800/30775 | 有效 10675 | 失败 14879
+2026-12-31 22:09:49,492 - 进度 25850/30775 | 有效 10719 | 失败 14885
+2026-12-31 22:09:50,394 - 进度 25900/30775 | 有效 10765 | 失败 14889
+2026-12-31 22:09:51,313 - 进度 25950/30775 | 有效 10811 | 失败 14893
+2026-12-31 22:09:52,122 - 进度 26000/30775 | 有效 10850 | 失败 14904
+2026-12-31 22:09:52,987 - 进度 26050/30775 | 有效 10897 | 失败 14907
+2026-12-31 22:09:54,079 - 进度 26100/30775 | 有效 10941 | 失败 14913
+2026-12-31 22:09:54,954 - 进度 26150/30775 | 有效 10986 | 失败 14918
+2026-12-31 22:09:55,707 - 进度 26200/30775 | 有效 11032 | 失败 14922
+2026-12-31 22:09:56,041 - 进度 26250/30775 | 有效 11055 | 失败 14949
+2026-12-31 22:09:56,941 - 进度 26300/30775 | 有效 11101 | 失败 14953
+2026-12-31 22:09:57,710 - 进度 26350/30775 | 有效 11139 | 失败 14965
+2026-12-31 22:09:58,952 - 进度 26400/30775 | 有效 11183 | 失败 14971
+2026-12-31 22:09:59,898 - 进度 26450/30775 | 有效 11229 | 失败 14975
+2026-12-31 22:10:00,930 - 进度 26500/30775 | 有效 11277 | 失败 14977
+2026-12-31 22:10:01,792 - 进度 26550/30775 | 有效 11321 | 失败 14983
+2026-12-31 22:10:02,911 - 进度 26600/30775 | 有效 11367 | 失败 14987
+2026-12-31 22:10:03,565 - 进度 26650/30775 | 有效 11414 | 失败 14990
+2026-12-31 22:10:04,293 - 进度 26700/30775 | 有效 11461 | 失败 14993
+2026-12-31 22:10:05,160 - 进度 26750/30775 | 有效 11501 | 失败 15003
+2026-12-31 22:10:06,137 - 进度 26800/30775 | 有效 11532 | 失败 15022
+2026-12-31 22:10:07,670 - 进度 26850/30775 | 有效 11573 | 失败 15031
+2026-12-31 22:10:08,787 - 进度 26900/30775 | 有效 11617 | 失败 15037
+2026-12-31 22:10:09,551 - 进度 26950/30775 | 有效 11664 | 失败 15040
+2026-12-31 22:10:10,377 - 进度 27000/30775 | 有效 11711 | 失败 15043
+2026-12-31 22:10:11,480 - 进度 27050/30775 | 有效 11759 | 失败 15045
+2026-12-31 22:10:12,203 - 进度 27100/30775 | 有效 11809 | 失败 15045
+2026-12-31 22:10:13,271 - 进度 27150/30775 | 有效 11859 | 失败 15045
+2026-12-31 22:10:14,002 - 进度 27200/30775 | 有效 11908 | 失败 15046
+2026-12-31 22:10:14,586 - 进度 27250/30775 | 有效 11958 | 失败 15046
+2026-12-31 22:10:15,343 - 进度 27300/30775 | 有效 12008 | 失败 15046
+2026-12-31 22:10:16,407 - 进度 27350/30775 | 有效 12058 | 失败 15046
+2026-12-31 22:10:16,799 - 进度 27400/30775 | 有效 12108 | 失败 15046
+2026-12-31 22:10:17,102 - 进度 27450/30775 | 有效 12158 | 失败 15046
+2026-12-31 22:10:17,433 - 进度 27500/30775 | 有效 12208 | 失败 15046
+2026-12-31 22:10:17,867 - 进度 27550/30775 | 有效 12258 | 失败 15046
+2026-12-31 22:10:18,109 - 进度 27600/30775 | 有效 12308 | 失败 15046
+2026-12-31 22:10:18,403 - 进度 27650/30775 | 有效 12358 | 失败 15046
+2026-12-31 22:10:18,711 - 进度 27700/30775 | 有效 12408 | 失败 15046
+2026-12-31 22:10:19,816 - 进度 27750/30775 | 有效 12458 | 失败 15046
+2026-12-31 22:10:20,750 - 进度 27800/30775 | 有效 12508 | 失败 15046
+2026-12-31 22:10:21,642 - 进度 27850/30775 | 有效 12558 | 失败 15046
+2026-12-31 22:10:22,933 - 进度 27900/30775 | 有效 12608 | 失败 15046
+2026-12-31 22:10:23,443 - 进度 27950/30775 | 有效 12658 | 失败 15046
+2026-12-31 22:10:23,989 - 进度 28000/30775 | 有效 12708 | 失败 15046
+2026-12-31 22:10:24,583 - 进度 28050/30775 | 有效 12758 | 失败 15046
+2026-12-31 22:10:25,574 - 进度 28100/30775 | 有效 12808 | 失败 15046
+2026-12-31 22:10:26,634 - 进度 28150/30775 | 有效 12858 | 失败 15046
+2026-12-31 22:10:27,458 - 进度 28200/30775 | 有效 12908 | 失败 15046
+2026-12-31 22:10:27,798 - 进度 28250/30775 | 有效 12958 | 失败 15046
+2026-12-31 22:10:29,814 - 进度 28300/30775 | 有效 13008 | 失败 15046
+2026-12-31 22:10:31,178 - 进度 28350/30775 | 有效 13058 | 失败 15046
+2026-12-31 22:10:31,961 - 进度 28400/30775 | 有效 13108 | 失败 15046
+2026-12-31 22:10:32,966 - 进度 28450/30775 | 有效 13155 | 失败 15049
+2026-12-31 22:10:33,666 - 进度 28500/30775 | 有效 13203 | 失败 15051
+2026-12-31 22:10:34,690 - 进度 28550/30775 | 有效 13251 | 失败 15053
+2026-12-31 22:10:35,594 - 进度 28600/30775 | 有效 13296 | 失败 15058
+2026-12-31 22:10:36,559 - 进度 28650/30775 | 有效 13344 | 失败 15060
+2026-12-31 22:10:37,469 - 进度 28700/30775 | 有效 13389 | 失败 15065
+2026-12-31 22:10:38,169 - 进度 28750/30775 | 有效 13433 | 失败 15071
+2026-12-31 22:10:38,902 - 进度 28800/30775 | 有效 13472 | 失败 15082
+2026-12-31 22:10:39,969 - 进度 28850/30775 | 有效 13514 | 失败 15090
+2026-12-31 22:10:41,127 - 进度 28900/30775 | 有效 13561 | 失败 15093
+2026-12-31 22:10:41,813 - 进度 28950/30775 | 有效 13610 | 失败 15094
+2026-12-31 22:10:42,927 - 进度 29000/30775 | 有效 13655 | 失败 15099
+2026-12-31 22:10:44,318 - 进度 29050/30775 | 有效 13699 | 失败 15105
+2026-12-31 22:10:45,629 - 进度 29100/30775 | 有效 13743 | 失败 15111
+2026-12-31 22:10:46,565 - 进度 29150/30775 | 有效 13783 | 失败 15121
+2026-12-31 22:10:47,503 - 进度 29200/30775 | 有效 13825 | 失败 15129
+2026-12-31 22:10:48,524 - 进度 29250/30775 | 有效 13869 | 失败 15135
+2026-12-31 22:10:49,858 - 进度 29300/30775 | 有效 13914 | 失败 15140
+2026-12-31 22:10:50,726 - 进度 29350/30775 | 有效 13959 | 失败 15145
+2026-12-31 22:10:51,772 - 进度 29400/30775 | 有效 14004 | 失败 15150
+2026-12-31 22:10:52,668 - 进度 29450/30775 | 有效 14049 | 失败 15155
+2026-12-31 22:10:53,578 - 进度 29500/30775 | 有效 14094 | 失败 15160
+2026-12-31 22:10:54,283 - 进度 29550/30775 | 有效 14136 | 失败 15168
+2026-12-31 22:10:55,278 - 进度 29600/30775 | 有效 14179 | 失败 15175
+2026-12-31 22:10:56,306 - 进度 29650/30775 | 有效 14219 | 失败 15185
+2026-12-31 22:10:57,260 - 进度 29700/30775 | 有效 14262 | 失败 15192
+2026-12-31 22:10:58,168 - 进度 29750/30775 | 有效 14304 | 失败 15200
+2026-12-31 22:10:59,216 - 进度 29800/30775 | 有效 14351 | 失败 15203
+2026-12-31 22:11:00,163 - 进度 29850/30775 | 有效 14399 | 失败 15205
+2026-12-31 22:11:01,132 - 进度 29900/30775 | 有效 14436 | 失败 15218
+2026-12-31 22:11:01,894 - 进度 29950/30775 | 有效 14476 | 失败 15228
+2026-12-31 22:11:02,517 - 进度 30000/30775 | 有效 14501 | 失败 15253
+2026-12-31 22:11:03,856 - 进度 30050/30775 | 有效 14540 | 失败 15264
+2026-12-31 22:11:04,417 - 进度 30100/30775 | 有效 14576 | 失败 15278
+2026-12-31 22:11:05,158 - 进度 30150/30775 | 有效 14615 | 失败 15289
+2026-12-31 22:11:05,904 - 进度 30200/30775 | 有效 14651 | 失败 15303
+2026-12-31 22:11:06,269 - 进度 30250/30775 | 有效 14701 | 失败 15303
+2026-12-31 22:11:07,097 - 进度 30300/30775 | 有效 14750 | 失败 15304
+2026-12-31 22:11:07,933 - 进度 30350/30775 | 有效 14799 | 失败 15305
+2026-12-31 22:11:08,735 - 进度 30400/30775 | 有效 14849 | 失败 15305
+2026-12-31 22:11:09,788 - 进度 30450/30775 | 有效 14899 | 失败 15305
+2026-12-31 22:11:17,596 - 进度 30500/30775 | 有效 14937 | 失败 15314
+2026-12-31 22:11:18,808 - 进度 30550/30775 | 有效 14953 | 失败 15334
+2026-12-31 22:11:25,271 - 进度 30600/30775 | 有效 14981 | 失败 15334
+2026-12-31 22:11:35,405 - 进度 30650/30775 | 有效 14981 | 失败 15334
+2026-12-31 22:11:49,229 - 进度 30700/30775 | 有效 14981 | 失败 15334
+2026-12-31 22:12:02,817 - 进度 30750/30775 | 有效 14981 | 失败 15334
+2026-12-31 22:12:10,156 - 完成 | 有效 14982 | 新增失败 15334
+2026-12-31 22:12:10,357 - 黑名单已更新: 新增 12085 个
+2026-12-31 22:12:10,455 - 保存成功：白名单15441条，黑名单208276条
+2026-12-31 22:12:10,457 - 总耗时：1906.2s
+2026-12-31 22:12:10,457 - ==================================================
